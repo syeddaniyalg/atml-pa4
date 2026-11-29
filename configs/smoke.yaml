@@ -1,0 +1,17 @@
+task1:
+  data: {window: 64, scored_tokens: 600, calib_n: 8, dev_n: 4, hellaswag_n: 12, hellaswag_diag_n: 6}
+  eval: {ppl_batch: 4, hs_batch: 8, calib_batch: 4, continuation_prompts: 2, continuation_prompt_tokens: 8, continuation_new_tokens: 6}
+  prune: {lambdas: [0.0, 0.1]}
+  quant: {awq_grid: 4, probe_bits: [2, 4]}
+  resources: {warmup: 1, reps: 2, prefill_lengths: [32, 64], decode_prompt: 32, decode_tokens: 4}
+  bootstrap: {n: 200}
+task2:
+  part_a: {lengths: [64, 128], tiles: [16, 32], bench_tile: 32, warmup: 1, reps: 2, fp64_max_len: 128, grad_max_len: 128}
+  part_b: {updates: 30, warmup: 5, eval_steps: [15, 30], save_every: 10, seeds: [6304], test_n: 16, dev_n: 8, eval_batch: 16, sweep_lengths: [256, 512], sweep_batch: 2, sweep_warmup: 1, sweep_reps: 2, batch: 8}
+  part_c: {max_new_tokens: 6, bootstrap: 100, bench_batches: [1, 2], bench_lengths: [128, 192], bench_warmup: 1, bench_reps: 2, aligned_cases: 2, group: 16, sink: 2, recent: 8}
+task3:
+  distill: {quota_math: 120, quota_short: 40, cap_math: 24, cap_short: 8, tokens_per_update: 32, gen_batch: 4, save_every: 2, lora_r: 4, lora_alpha: 8}
+  spec: {reps: 1, cap: 12, fixed_n: 2, unmerged_n: 2, cost_lengths: [16, 32], cost_warmup: 1, cost_reps: 2, bootstrap: 100}
+  quality: {cap_math: 16, cap_short: 8, reps: 1}
+  banks: {bins: [[1, 4, 2], [5, 8, 2], [9, 12, 2], [13, 20, 2]], own_cap: 20}
+  toy: {samples: 20000}

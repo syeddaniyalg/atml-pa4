@@ -1,0 +1,55 @@
+seed: 6304
+target:
+  name: Qwen/Qwen2.5-1.5B-Instruct
+  revision: 989aa7980e4cf806f80c7fef2b1adb7bc71aa306
+draft:
+  name: Qwen/Qwen2.5-0.5B-Instruct
+  revision: 7ae557604adf67be50417f59c2c2f167def9a775
+data:
+  gsm8k_train: task3/gsm8k_train.json
+  shortform_train: task3/shortform_train.jsonl
+  test: task3/test.jsonl
+  banks: task3/banks
+eos_tokens: ["<|im_end|>", "<|endoftext|>"]
+system_prompt: null
+math_suffix: ""
+distill:
+  seeds: [6304, 6305]
+  methods: [off_policy, on_policy]
+  quota_math: 30000
+  quota_short: 10000
+  cap_math: 192
+  cap_short: 32
+  temperature: 1.0
+  tokens_per_update: 256
+  lr: 0.0003
+  weight_decay: 0.01
+  clip: 1.0
+  lora_r: 8
+  lora_alpha: 16
+  lora_targets: [q_proj, k_proj, v_proj, o_proj]
+  gen_batch: 8
+  save_every: 10
+spec:
+  gammas: [2, 4]
+  reps: 2
+  cap: 64
+  temperature: 1.0
+  fixed_n: 24
+  unmerged_n: 24
+  cost_lengths: [128, 512, 1024]
+  cost_warmup: 3
+  cost_reps: 10
+  bootstrap: 2000
+quality:
+  cap_math: 512
+  cap_short: 32
+  reps: 2
+banks:
+  bins: [[1, 16, 8], [17, 32, 8], [33, 64, 16], [65, 192, 16]]
+  own_cap: 192
+toy:
+  samples: 100000
+  length: 3
+  gamma: 2
+  alpha: 0.01

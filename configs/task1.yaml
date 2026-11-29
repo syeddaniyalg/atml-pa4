@@ -1,0 +1,51 @@
+seed: 6304
+model:
+  name: Qwen/Qwen2.5-1.5B
+  revision: 8faed761d45a263340a0528343f099c05c9a4323
+  dtype: float16
+  attn: sdpa
+data:
+  calib: task1/calib.json
+  dev: task1/dev.json
+  wikitext: task1/wikitext2_test_windows.json
+  c4val: task1/c4_validation_windows.json
+  hellaswag: task1/hellaswag_val.json
+  window: 512
+  scored_tokens: 50000
+  calib_n: 128
+  dev_n: 32
+  hellaswag_n: 2000
+  hellaswag_diag_n: 512
+eval:
+  ppl_batch: 4
+  hs_batch: 16
+  calib_batch: 8
+  logit_chunk: 256
+  continuation_prompts: 3
+  continuation_prompt_tokens: 64
+  continuation_new_tokens: 40
+prune:
+  sparsities: [0.25, 0.5, 0.75]
+  p3_sparsities: [0.5, 0.75]
+  bounds: [0.10, 0.85]
+  owl_m: 5.0
+  measures: [delta_nll, gram_error, owl_outlier]
+  lambdas: [0.0, 0.04, 0.08, 0.12, 0.16, 0.20]
+quant:
+  bits: [8, 4, 3]
+  group: 128
+  meta_bytes_per_group: 3
+  awq_grid: 20
+  mixed_bits: [2, 3, 4, 8]
+  q3_budgets: {int4: 4, int3: 3}
+  q3_measures: [delta_nll, gram_error]
+  probe_bits: [2, 3, 4, 8]
+resources:
+  warmup: 3
+  reps: 10
+  prefill_lengths: [512, 2048]
+  decode_prompt: 512
+  decode_tokens: 64
+bootstrap:
+  n: 10000
+full_hellaswag: [baseline, p1_s50, p2_s50, p3_s50, q1_b4, q1_b3, q2_b4, q2_b3, q3_int4, q3_int3]
