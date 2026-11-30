@@ -144,7 +144,7 @@ def train(cfg, run, seed):
                 row[reg] = evaluate(model, s, b["eval_batch"])[0]
             append_jsonl(d / "dev_evals.jsonl", row)
             save_torch(d / f"ckpt_{step + 1}.pt", model.state_dict())
-            pb.write(f"{run['name']} s{seed} step {step + 1} dev acc " + " ".join(f"{r}={row[r]['acc']:.3f}" for r in devsets))
+            log(f"{run['name']} s{seed} step {step + 1} dev acc " + " ".join(f"{r}={row[r]['acc']:.3f}" for r in devsets))
         if (step + 1) % b["save_every"] == 0 or step + 1 == b["updates"]:
             save_torch(d / "state.pt", dict(model=model.state_dict(), opt=opt.state_dict(), sched=sched.state_dict(), step=step + 1, rng=torch.get_rng_state()))
     save_torch(d / "final.pt", model.state_dict())

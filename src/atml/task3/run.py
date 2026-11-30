@@ -4,6 +4,7 @@ from ..common.config import load_config
 from ..common.io import save_json
 from ..common.models import load_tokenizer
 from ..common.paths import out_file, smoke
+from ..common.progress import log
 from . import banks, bench, data, distill, quality
 
 
@@ -39,7 +40,7 @@ def main():
         tokenizer_checks(cfg)
     elif a.cmd == "course-banks":
         if smoke():
-            print("smoke mode: course prefix banks replaced by locally generated banks")
+            log("smoke mode: course prefix banks replaced by locally generated banks")
             return
         from ..common import course
         if not course.has(course.BANKS):

@@ -1,21 +1,14 @@
 import os
+import queue
+import re
 import shutil
 import subprocess
 import sys
+import threading
 import time
-from collections import deque
 from pathlib import Path
 
 from .paths import out_dir
-
-
-def in_notebook():
-    try:
-        from IPython import get_ipython
-        ip = get_ipython()
-        return ip is not None and ("IPKernelApp" in ip.config or "google.colab" in sys.modules)
-    except Exception:
-        return False
 
 
 def gpu_count():
@@ -29,113 +22,86 @@ def gpu_count():
         return 1
 
 
-class Tail:
-    def __init__(self, path, keep):
-        self.path, self.pos, self.partial, self.live = Path(path), 0, "", ""
-        self.lines = deque(maxlen=keep)
-        self.fresh = []
-
-    def poll(self):
-        if not self.path.exists():
-            return
-        with open(self.path, "rb") as f:
-            f.seek(self.pos)
-            data = f.read()
-        self.pos += len(data)
-        parts = (self.partial + data.decode("utf-8", errors="replace")).split("\n")
-        self.partial = parts.pop()
-        for line in parts:
-            segs = [s for s in line.split("\r") if s.strip()]
-            if segs:
-                self.lines.append(segs[-1])
-                self.fresh.append(segs[-1])
-        segs = [s for s in self.partial.split("\r") if s.strip()]
-        self.live = segs[-1] if segs else ""
+def _say(lock, msg):
+    with lock:
+        print(msg, flush=True)
 
 
-class Slot:
-    def __init__(self, gpu):
-        self.gpu, self.job, self.proc, self.tail, self.t0, self.handle = gpu, None, None, None, 0.0, None
+def _pump(proc, prefix, lock, logf):
+    buf = ""
+    while True:
+        chunk = proc.stdout.read1(4096)
+        if not chunk:
+            break
+        text = chunk.decode("utf-8", errors="replace")
+        logf.write(text)
+        logf.flush()
+        buf += text
+        parts = re.split(r"[\r\n]", buf)
+        buf = parts.pop()
+        with lock:
+            for part in parts:
+                if part.strip():
+                    print(f"{prefix} {part}", flush=True)
+    if buf.strip():
+        _say(lock, f"{prefix} {buf}")
 
-    def text(self):
-        if self.job is None:
-            return f"[GPU {self.gpu}] idle"
-        el = time.time() - self.t0
-        body = "\n".join(self.tail.lines)
-        return f"[GPU {self.gpu}] {self.job['name']}  ({el / 60:.1f} min)\n{body}\n{self.tail.live}"
 
-
-def run_jobs(jobs, gpus=None, keep=8, refresh=1.0, log_subdir="logs", stop_on_error=False):
+def run_jobs(jobs, gpus=None, interval=20, log_subdir="logs"):
     if gpus is None:
         gpus = list(range(gpu_count()))
-    pending = deque(jobs)
-    slots = [Slot(g) for g in gpus]
+    if hasattr(sys.stdout, "reconfigure"):
+        try:
+            sys.stdout.reconfigure(errors="replace")
+        except Exception:
+            pass
     keep_root = out_dir(log_subdir)
     log_root = Path(os.environ["ATML_LOGS"]) if os.environ.get("ATML_LOGS") else keep_root
     log_root.mkdir(parents=True, exist_ok=True)
-    nb = in_notebook()
-    if not nb and hasattr(sys.stdout, "reconfigure"):
-        sys.stdout.reconfigure(errors="replace")
-    if nb:
-        from IPython.display import Pretty, display
-        head = display(Pretty(""), display_id=True)
-        for s in slots:
-            s.handle = display(Pretty(s.text()), display_id=True)
-    results, failed = [], []
-    last_live = 0.0
-    while pending or any(s.job for s in slots):
-        for s in slots:
-            if s.job is None and pending and not (failed and stop_on_error):
-                job = pending.popleft()
-                log = log_root / f"{job['name']}.log"
-                env = dict(os.environ)
-                env.update(job.get("env", {}))
-                env["CUDA_VISIBLE_DEVICES"] = str(s.gpu)
-                env["PYTHONUNBUFFERED"] = "1"
-                env["PYTHONIOENCODING"] = "utf-8"
-                f = open(log, "w", encoding="utf-8")
-                f.write(f"$ {' '.join(map(str, job['cmd']))}\n")
-                f.flush()
-                s.proc = subprocess.Popen(job["cmd"], stdout=f, stderr=subprocess.STDOUT, env=env, cwd=job.get("cwd"))
-                s.logf, s.job, s.t0, s.tail = f, job, time.time(), Tail(log, keep)
-            if s.job is not None:
-                s.tail.poll()
-                code = s.proc.poll()
-                if code is not None:
-                    s.tail.poll()
-                    s.logf.close()
-                    if log_root != keep_root:
-                        shutil.copy2(s.tail.path, keep_root / s.tail.path.name)
-                    res = dict(name=s.job["name"], gpu=s.gpu, code=code, minutes=(time.time() - s.t0) / 60, log=str(s.tail.path))
-                    results.append(res)
-                    if code != 0:
-                        failed.append(res)
-                    if not nb:
-                        for l in s.tail.fresh:
-                            print(f"[GPU {s.gpu}|{s.job['name']}] {l}", flush=True)
-                        print(f"[GPU {s.gpu}] finished {s.job['name']} code={code} in {res['minutes']:.1f} min", flush=True)
-                    s.job = None
-        if nb:
-            done = len(results)
-            head.update(Pretty(f"jobs done {done}/{len(jobs)}  failed {len(failed)}  pending {len(pending)}"))
-            for s in slots:
-                s.handle.update(Pretty(s.text()))
-        else:
-            for s in slots:
-                if s.job is not None:
-                    for l in s.tail.fresh:
-                        print(f"[GPU {s.gpu}|{s.job['name']}] {l}", flush=True)
-                    s.tail.fresh = []
-            if time.time() - last_live > 30:
-                for s in slots:
-                    if s.job is not None and s.tail.live:
-                        print(f"[GPU {s.gpu}|{s.job['name']}] {s.tail.live}", flush=True)
-                last_live = time.time()
-        time.sleep(refresh)
+    pending = queue.Queue()
+    for j in jobs:
+        pending.put(j)
+    lock = threading.Lock()
+    results = {}
+    t_start = time.time()
+    _say(lock, f"=== {len(jobs)} jobs on GPUs {list(gpus)}")
+
+    def worker(gpu):
+        while True:
+            try:
+                job = pending.get_nowait()
+            except queue.Empty:
+                return
+            prefix = f"[{job['name']}|gpu{gpu}]"
+            log = log_root / f"{job['name']}.log"
+            env = dict(os.environ)
+            env.update(job.get("env", {}))
+            env["CUDA_VISIBLE_DEVICES"] = str(gpu)
+            env["PYTHONUNBUFFERED"] = "1"
+            env["PYTHONIOENCODING"] = "utf-8"
+            env["ATML_TQDM_INTERVAL"] = str(interval)
+            start = time.time()
+            _say(lock, f"{prefix} start: {' '.join(map(str, job['cmd'][1:]))}")
+            with open(log, "w", encoding="utf-8") as logf:
+                logf.write(f"$ {' '.join(map(str, job['cmd']))}{os.linesep}")
+                proc = subprocess.Popen(job["cmd"], stdout=subprocess.PIPE, stderr=subprocess.STDOUT, env=env, cwd=job.get("cwd"))
+                _pump(proc, prefix, lock, logf)
+                code = proc.wait()
+            if log_root != keep_root:
+                shutil.copy2(log, keep_root / log.name)
+            results[job["name"]] = dict(name=job["name"], gpu=gpu, code=code, minutes=(time.time() - start) / 60, log=str(keep_root / log.name))
+            _say(lock, f"{prefix} exit={code} in {(time.time() - start) / 60:.1f} min ({len(results)}/{len(jobs)} done)")
+
+    threads = [threading.Thread(target=worker, args=(g,), daemon=True) for g in gpus]
+    for t in threads:
+        t.start()
+    for t in threads:
+        t.join()
+    failed = [r for r in results.values() if r["code"] != 0]
+    _say(lock, f"=== stage finished in {(time.time() - t_start) / 60:.1f} min: {len(results) - len(failed)} ok, {len(failed)} failed")
     if failed:
-        msg = "\n".join(f"{r['name']} (code {r['code']}) log: {r['log']}" for r in failed)
-        raise RuntimeError(f"failed jobs:\n{msg}")
-    return results
+        raise RuntimeError("jobs failed: " + ", ".join(f"{r['name']} (exit {r['code']}, log {r['log']})" for r in failed))
+    return list(results.values())
 
 
 def job(name, module, *args, env=None):
