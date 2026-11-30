@@ -1,0 +1,17 @@
+{
+ "method": "off_policy",
+ "seed": 6305,
+ "updates": 157,
+ "skipped_updates": 1,
+ "used": {
+  "math": 30000,
+  "short": 10000
+ },
+ "presentations": 760,
+ "teacher_pool_seconds": 550.1454062461853,
+ "rollout_seconds": 0.0,
+ "teacher_scoring_seconds": 46.084647371997704,
+ "train_seconds": 134.86037585000076,
+ "peak_allocated": 5403921408,
+ "adapter_params": 1081344
+}

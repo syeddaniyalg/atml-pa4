@@ -1,0 +1,15 @@
+{
+ "vocab_equal": true,
+ "chat_template_equal": true,
+ "prompts_checked": 15,
+ "prompt_ids_equal": true,
+ "eos_target": [
+  151645,
+  151643
+ ],
+ "eos_draft": [
+  151645,
+  151643
+ ],
+ "example": "<|im_start|>system\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\n<|im_start|>user\nJanet\u2019s ducks lay 16 eggs per day. She eats three for breakfast every morning and bakes muffins for her friends every day with four. She sells the remainder at the farmers' market daily for $2 per fresh duck egg. How much in dollars does she make every day at the farmers' market?<|im_end|>\n<|im_start|>assistant\n"
+}

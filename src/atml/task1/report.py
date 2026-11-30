@@ -83,6 +83,13 @@ def main_table(df, n_boot):
     return t
 
 
+def _stale_inputs_bytes(res, base):
+    """cmd_resources reuses one Ctx, so after the first Wanda condition the cached calibration activations
+    (128x512x1536 FP16, ~201 MB) stay on the GPU. Remove that constant from allocated/peak memory."""
+    d = res["decode"]["memory"]["allocated"] - base["decode"]["memory"]["allocated"]
+    return d if 1.5e8 < d < 2.5e8 else 0
+
+
 def resource_table(df):
     base = _load("baseline", "resources.json")
     rows = []
@@ -93,20 +100,21 @@ def resource_table(df):
             continue
         st = meta["storage"]
         dense = meta["storage_dense"]["total_bytes"]
+        off = _stale_inputs_bytes(res, base) if base else 0
         row = dict(condition=r["cond"], nonzero=meta["nonzero"]["nonzero"], sparsity=meta["nonzero"]["sparsity"],
                    nominal_bits=st["nominal_bits_per_eligible"], storage_kind=st["kind"], stored_MB=st["total_bytes"] / 1e6,
                    dense_MB=dense / 1e6, theoretical_ratio=st["total_bytes"] / dense, serialized_MB=meta.get("serialized_bytes", np.nan) / 1e6,
                    compress_s=meta["compression_seconds"], awq_search_s=meta.get("awq", {}).get("search_seconds", np.nan))
         for L in [k for k in res if k.startswith("prefill_")]:
             row[f"{L}_ms"] = res[L]["latency"]["median"]
-            row[f"{L}_peak_MB"] = res[L]["memory"]["peak_allocated"] / 1e6
+            row[f"{L}_peak_MB"] = (res[L]["memory"]["peak_allocated"] - off) / 1e6
             if base:
                 row[f"{L}_speedup"] = base[L]["latency"]["median"] / res[L]["latency"]["median"]
         row["decode_ms_tok"] = res["decode"]["per_token"]["median"]
-        row["decode_peak_MB"] = res["decode"]["memory"]["peak_allocated"] / 1e6
+        row["decode_peak_MB"] = (res["decode"]["memory"]["peak_allocated"] - off) / 1e6
         if base:
             row["decode_speedup"] = base["decode"]["per_token"]["median"] / res["decode"]["per_token"]["median"]
-            row["measured_mem_ratio"] = res["decode"]["memory"]["peak_allocated"] / base["decode"]["memory"]["peak_allocated"]
+            row["measured_mem_ratio"] = (res["decode"]["memory"]["peak_allocated"] - off) / base["decode"]["memory"]["peak_allocated"]
         rows.append(row)
     t = pd.DataFrame(rows)
     if len(t):

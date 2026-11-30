@@ -1,0 +1,16 @@
+\begin{tabular}{lllllr}
+\toprule
+comparison & diff\_pp & lo\_pp & hi\_pp & p & n\_prompts \\
+\midrule
+qa\_evict - sink\_recent & 65 & 57.78 & 71.67 & 0 & 180 \\
+int4\_channel\_k - int4\_token & 100 & 100 & 100 & 0 & 180 \\
+hybrid - qa\_evict & 1.111 & 0 & 2.778 & 0.263 & 180 \\
+hybrid - int4\_channel\_k & -0.5556 & -1.667 & 0 & 0.736 & 180 \\
+int4\_channel\_k - sink\_recent & 66.67 & 59.44 & 73.33 & 0 & 180 \\
+sink\_recent - fp16 & -66.67 & -73.33 & -59.44 & 0 & 180 \\
+qa\_evict - fp16 & -1.667 & -3.889 & 0 & 0.104 & 180 \\
+int4\_token - fp16 & -100 & -100 & -100 & 0 & 180 \\
+int4\_channel\_k - fp16 & 0 & 0 & 0 & 1 & 180 \\
+hybrid - fp16 & -0.5556 & -1.667 & 0 & 0.736 & 180 \\
+\bottomrule
+\end{tabular}

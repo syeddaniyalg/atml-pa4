@@ -1,0 +1,20 @@
+\begin{tabular}{llll}
+\toprule
+method & dtype & forward & forward\_backward \\
+\midrule
+dense & float16 & ok & ok,oom \\
+dense & float32 & ok & ok,oom \\
+sdpa\_cudnn\_attention & float16 & unsupported & unsupported \\
+sdpa\_cudnn\_attention & float32 & unsupported & unsupported \\
+sdpa\_default & float16 & ok & ok \\
+sdpa\_default & float32 & ok & ok \\
+sdpa\_efficient\_attention & float16 & ok & ok \\
+sdpa\_efficient\_attention & float32 & ok & ok \\
+sdpa\_flash\_attention & float16 & unsupported & unsupported \\
+sdpa\_flash\_attention & float32 & unsupported & unsupported \\
+sdpa\_math & float16 & ok & ok \\
+sdpa\_math & float32 & ok & ok \\
+tiled\_128 & float16 & ok & ok \\
+tiled\_128 & float32 & ok & ok \\
+\bottomrule
+\end{tabular}

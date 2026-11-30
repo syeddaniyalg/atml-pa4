@@ -1,0 +1,11 @@
+\begin{tabular}{llllllll}
+\toprule
+run & acc\_mean\_k16\_far & acc\_mean\_k16\_mixed & acc\_mean\_k16\_near & acc\_std\_k16\_far & acc\_std\_k16\_mixed & acc\_std\_k16\_near & prediction \\
+\midrule
+dense\_k16\_mixed & 1 & 1 & 0.9999 & 0 & 3.524e-05 & 3.524e-05 &  \\
+dilated\_k16\_mixed & 0.06187 & 0.0624 & 0.06663 & 0.001593 & 0.002074 & 0.00104 &  \\
+linear\_k16\_mixed & 0.5232 & 0.5215 & 0.5196 & 0.4635 & 0.4638 & 0.4622 &  \\
+topk\_k16\_mixed & 1 & 1 & 1 & 0 & 0 & 0 & Content-selected top-64 attention keeps the attended-position count of the W=64 window but selects positions by query-key score; predicted far-regime accuracy at K=16 well above the window model and close to dense, with higher runtime than dense because all scores are computed before selection. \\
+window\_k16\_mixed & 0.01339 & 0.04132 & 0.07096 & 0.0006723 & 0.00185 & 0.002625 &  \\
+\bottomrule
+\end{tabular}

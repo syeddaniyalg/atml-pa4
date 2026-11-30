@@ -1,0 +1,10 @@
+$ /usr/bin/python3 -m atml.task2 c-bench
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796009892.431394   50113 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796009894.964235   50113 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+03:38:27 | bench B=1 L=2048: fp16 step 32.87 ms, unpack step 55.96 ms
+03:38:31 | bench B=1 L=4096: fp16 step 39.73 ms, unpack step 71.57 ms
+03:38:41 | bench B=8 L=2048: fp16 step 36.42 ms, unpack step 148.13 ms
+03:39:01 | bench B=8 L=4096: fp16 step 54.39 ms, unpack step 276.80 ms

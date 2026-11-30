@@ -1,0 +1,52 @@
+\begin{tabular}{lllllllll}
+\toprule
+case & dtype & method & finite & rel\_fro & max\_abs & row\_finite & row\_max\_abs & status \\
+\midrule
+extreme\_scores\_x1.0 & float16 & dense & True & 0.0004512 & 0.001378 & NaN &  & NaN \\
+extreme\_scores\_x1.0 & float16 & tiled\_128 & True & 0.0002005 & 0.0008559 & NaN &  & NaN \\
+extreme\_scores\_x1.0 & float16 & sdpa\_default & True & 0.0002513 & 0.0008559 & NaN &  & NaN \\
+extreme\_scores\_x1.0 & float16 & sdpa\_flash\_attention & NaN &  &  & NaN &  & unsupported \\
+extreme\_scores\_x1.0 & float16 & sdpa\_efficient\_attention & True & 0.0002513 & 0.0008559 & NaN &  & NaN \\
+extreme\_scores\_x1.0 & float16 & sdpa\_math & True & 0.0002005 & 0.0008559 & NaN &  & NaN \\
+extreme\_scores\_x1.0 & float16 & sdpa\_cudnn\_attention & NaN &  &  & NaN &  & unsupported \\
+extreme\_scores\_x30.0 & float16 & dense & True & 0.0033 & 0.08275 & NaN &  & NaN \\
+extreme\_scores\_x30.0 & float16 & tiled\_128 & True & 0.001133 & 0.03844 & NaN &  & NaN \\
+extreme\_scores\_x30.0 & float16 & sdpa\_default & True & 0.001133 & 0.03844 & NaN &  & NaN \\
+extreme\_scores\_x30.0 & float16 & sdpa\_flash\_attention & NaN &  &  & NaN &  & unsupported \\
+extreme\_scores\_x30.0 & float16 & sdpa\_efficient\_attention & True & 0.001133 & 0.03844 & NaN &  & NaN \\
+extreme\_scores\_x30.0 & float16 & sdpa\_math & True & 0.001133 & 0.03844 & NaN &  & NaN \\
+extreme\_scores\_x30.0 & float16 & sdpa\_cudnn\_attention & NaN &  &  & NaN &  & unsupported \\
+extreme\_scores\_x100.0 & float16 & dense & True & 0.006347 & 0.2542 & NaN &  & NaN \\
+extreme\_scores\_x100.0 & float16 & tiled\_128 & True & 0.00201 & 0.08601 & NaN &  & NaN \\
+extreme\_scores\_x100.0 & float16 & sdpa\_default & True & 0.002009 & 0.08601 & NaN &  & NaN \\
+extreme\_scores\_x100.0 & float16 & sdpa\_flash\_attention & NaN &  &  & NaN &  & unsupported \\
+extreme\_scores\_x100.0 & float16 & sdpa\_efficient\_attention & True & 0.002009 & 0.08601 & NaN &  & NaN \\
+extreme\_scores\_x100.0 & float16 & sdpa\_math & True & 0.00201 & 0.08601 & NaN &  & NaN \\
+extreme\_scores\_x100.0 & float16 & sdpa\_cudnn\_attention & NaN &  &  & NaN &  & unsupported \\
+all\_masked\_row & float16 & dense & NaN &  &  & True & 0 & NaN \\
+all\_masked\_row & float16 & sdpa\_bool\_mask & NaN &  &  & True & 0 & NaN \\
+extreme\_scores\_x1.0 & float32 & dense & True & 3.348e-07 & 9.397e-07 & NaN &  & NaN \\
+extreme\_scores\_x1.0 & float32 & tiled\_128 & True & 2.78e-07 & 7.366e-07 & NaN &  & NaN \\
+extreme\_scores\_x1.0 & float32 & sdpa\_default & True & 3.423e-07 & 9.868e-07 & NaN &  & NaN \\
+extreme\_scores\_x1.0 & float32 & sdpa\_flash\_attention & NaN &  &  & NaN &  & unsupported \\
+extreme\_scores\_x1.0 & float32 & sdpa\_efficient\_attention & True & 3.423e-07 & 9.868e-07 & NaN &  & NaN \\
+extreme\_scores\_x1.0 & float32 & sdpa\_math & True & 3.391e-07 & 7.437e-07 & NaN &  & NaN \\
+extreme\_scores\_x1.0 & float32 & sdpa\_cudnn\_attention & NaN &  &  & NaN &  & unsupported \\
+extreme\_scores\_x30.0 & float32 & dense & True & 1.871e-06 & 6.359e-05 & NaN &  & NaN \\
+extreme\_scores\_x30.0 & float32 & tiled\_128 & True & 1.872e-06 & 6.357e-05 & NaN &  & NaN \\
+extreme\_scores\_x30.0 & float32 & sdpa\_default & True & 1.914e-06 & 6.427e-05 & NaN &  & NaN \\
+extreme\_scores\_x30.0 & float32 & sdpa\_flash\_attention & NaN &  &  & NaN &  & unsupported \\
+extreme\_scores\_x30.0 & float32 & sdpa\_efficient\_attention & True & 1.914e-06 & 6.427e-05 & NaN &  & NaN \\
+extreme\_scores\_x30.0 & float32 & sdpa\_math & True & 1.875e-06 & 6.347e-05 & NaN &  & NaN \\
+extreme\_scores\_x30.0 & float32 & sdpa\_cudnn\_attention & NaN &  &  & NaN &  & unsupported \\
+extreme\_scores\_x100.0 & float32 & dense & True & 3.392e-06 & 0.0001292 & NaN &  & NaN \\
+extreme\_scores\_x100.0 & float32 & tiled\_128 & True & 3.391e-06 & 0.0001292 & NaN &  & NaN \\
+extreme\_scores\_x100.0 & float32 & sdpa\_default & True & 3.466e-06 & 0.0001381 & NaN &  & NaN \\
+extreme\_scores\_x100.0 & float32 & sdpa\_flash\_attention & NaN &  &  & NaN &  & unsupported \\
+extreme\_scores\_x100.0 & float32 & sdpa\_efficient\_attention & True & 3.466e-06 & 0.0001381 & NaN &  & NaN \\
+extreme\_scores\_x100.0 & float32 & sdpa\_math & True & 3.311e-06 & 0.0001282 & NaN &  & NaN \\
+extreme\_scores\_x100.0 & float32 & sdpa\_cudnn\_attention & NaN &  &  & NaN &  & unsupported \\
+all\_masked\_row & float32 & dense & NaN &  &  & True & 0 & NaN \\
+all\_masked\_row & float32 & sdpa\_bool\_mask & NaN &  &  & True & 0 & NaN \\
+\bottomrule
+\end{tabular}

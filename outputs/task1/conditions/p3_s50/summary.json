@@ -1,0 +1,23 @@
+{
+ "cond": "p3_s50",
+ "kind": "nonuniform",
+ "s": 0.5,
+ "compression_seconds": 26.494016408920288,
+ "sparsity": 0.5,
+ "total_bytes": 1941007360,
+ "eligible_bytes": 1473970176,
+ "nominal_bits": 9.0,
+ "calib_error": 0.027227650542917675,
+ "calib_block_error": 0.0030314374271256384,
+ "dev_nll": 2.8226152124459936,
+ "calib_nll": 2.887825207599648,
+ "ppl_wikitext": 24.99366813817628,
+ "ppl_c4": 20.757913068428586,
+ "nll_wikitext": 3.218622518315856,
+ "nll_c4": 3.032927526675603,
+ "n_wikitext": 50000,
+ "n_c4": 50000,
+ "hs_n": 2000,
+ "hs_acc": 0.422,
+ "hs_acc_norm": 0.5795
+}

@@ -1,0 +1,22 @@
+{
+ "cond": "baseline",
+ "kind": "dense",
+ "compression_seconds": 6.198883056640625e-06,
+ "sparsity": 2.224095204450549e-06,
+ "total_bytes": 3087428608,
+ "eligible_bytes": 2620391424,
+ "nominal_bits": 16.0,
+ "calib_error": 0.0,
+ "calib_block_error": 0.0,
+ "dev_nll": 2.5267618723859213,
+ "calib_nll": 2.616056599153108,
+ "ppl_wikitext": 16.107644182716182,
+ "ppl_c4": 14.961951527737952,
+ "nll_wikitext": 2.779293953268958,
+ "nll_c4": 2.705510413753611,
+ "n_wikitext": 50000,
+ "n_c4": 50000,
+ "hs_n": 2000,
+ "hs_acc": 0.5045,
+ "hs_acc_norm": 0.6945
+}

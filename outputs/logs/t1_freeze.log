@@ -1,0 +1,2 @@
+$ /usr/bin/python3 -m atml.task1 freeze
+03:58:23 | frozen allocations: {'p3_s50': 'p3_s50_owl_outlier_l0.08', 'p3_s75': 'p3_s75_owl_outlier_l0.2', 'q3_int4': 'q3_int4_delta_nll', 'q3_int3': 'q3_int3_delta_nll'}

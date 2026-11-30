@@ -1,0 +1,20 @@
+\begin{tabular}{llllllllll}
+\toprule
+run & k16\_far & k16\_mixed & k16\_near & k4\_far & k4\_mixed & k4\_near & k8\_far & k8\_mixed & k8\_near \\
+\midrule
+dense\_k16\_mixed & 1 & 1 & 0.9999 &  &  &  &  &  &  \\
+dense\_k16\_near & 0.9975 & 0.9989 & 1 &  &  &  &  &  &  \\
+dense\_k4\_mixed &  &  &  & 1 & 1 & 0.9998 &  &  &  \\
+dense\_k8\_mixed &  &  &  &  &  &  & 1 & 1 & 1 \\
+dilated\_k16\_mixed & 0.06187 & 0.0624 & 0.06663 &  &  &  &  &  &  \\
+dilated\_k4\_mixed &  &  &  & 0.2902 & 0.2913 & 0.2984 &  &  &  \\
+linear\_k16\_mixed & 0.5232 & 0.5215 & 0.5196 &  &  &  &  &  &  \\
+linear\_k4\_mixed &  &  &  & 0.9954 & 0.9955 & 0.9955 &  &  &  \\
+linear\_k8\_mixed &  &  &  &  &  &  & 0.9733 & 0.9722 & 0.9708 \\
+topk\_k16\_mixed & 1 & 1 & 1 &  &  &  &  &  &  \\
+window\_k16\_mixed & 0.01339 & 0.04132 & 0.07096 &  &  &  &  &  &  \\
+window\_k16\_near & 0.0152 & 0.2241 & 1 &  &  &  &  &  &  \\
+window\_k4\_near &  &  &  & 0.01579 & 0.2606 & 1 &  &  &  \\
+window\_k8\_near &  &  &  &  &  &  & 0.01489 & 0.2438 & 1 \\
+\bottomrule
+\end{tabular}

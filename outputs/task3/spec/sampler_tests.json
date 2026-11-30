@@ -1,0 +1,533 @@
+{
+ "toy": {
+  "n": 100000,
+  "gamma": 2,
+  "length": 3,
+  "alpha": 0.01,
+  "correct": {
+   "statistic": 24.277950000000054,
+   "df": 26,
+   "p_value": 0.5600752056321843,
+   "min_expected": 600.0,
+   "sequences": [
+    "000",
+    "001",
+    "002",
+    "010",
+    "011",
+    "012",
+    "020",
+    "021",
+    "022",
+    "100",
+    "101",
+    "102",
+    "110",
+    "111",
+    "112",
+    "120",
+    "121",
+    "122",
+    "200",
+    "201",
+    "202",
+    "210",
+    "211",
+    "212",
+    "220",
+    "221",
+    "222"
+   ],
+   "exact": [
+    0.18,
+    0.09,
+    0.03,
+    0.03,
+    0.075,
+    0.045,
+    0.015,
+    0.010000000000000002,
+    0.025,
+    0.036,
+    0.018,
+    0.006,
+    0.03,
+    0.075,
+    0.045,
+    0.027,
+    0.018,
+    0.045,
+    0.036,
+    0.018,
+    0.006,
+    0.008000000000000002,
+    0.020000000000000004,
+    0.012000000000000002,
+    0.03,
+    0.020000000000000004,
+    0.05
+   ],
+   "empirical": [
+    0.17925,
+    0.08977,
+    0.02944,
+    0.02969,
+    0.07444,
+    0.04577,
+    0.01447,
+    0.00997,
+    0.02494,
+    0.03605,
+    0.01823,
+    0.00624,
+    0.0302,
+    0.07479,
+    0.0459,
+    0.02739,
+    0.01726,
+    0.04464,
+    0.03616,
+    0.01893,
+    0.0064,
+    0.00769,
+    0.01952,
+    0.012,
+    0.02985,
+    0.02007,
+    0.05094
+   ],
+   "rounds": 165192,
+   "accepted": 169435,
+   "proposed": 295129,
+   "rejected": false
+  },
+  "incorrect_residual_is_p": {
+   "statistic": 22114.70648703704,
+   "df": 26,
+   "p_value": 0.0,
+   "min_expected": 600.0,
+   "sequences": [
+    "000",
+    "001",
+    "002",
+    "010",
+    "011",
+    "012",
+    "020",
+    "021",
+    "022",
+    "100",
+    "101",
+    "102",
+    "110",
+    "111",
+    "112",
+    "120",
+    "121",
+    "122",
+    "200",
+    "201",
+    "202",
+    "210",
+    "211",
+    "212",
+    "220",
+    "221",
+    "222"
+   ],
+   "exact": [
+    0.18,
+    0.09,
+    0.03,
+    0.03,
+    0.075,
+    0.045,
+    0.015,
+    0.010000000000000002,
+    0.025,
+    0.036,
+    0.018,
+    0.006,
+    0.03,
+    0.075,
+    0.045,
+    0.027,
+    0.018,
+    0.045,
+    0.036,
+    0.018,
+    0.006,
+    0.008000000000000002,
+    0.020000000000000004,
+    0.012000000000000002,
+    0.03,
+    0.020000000000000004,
+    0.05
+   ],
+   "empirical": [
+    0.07398,
+    0.05826,
+    0.01956,
+    0.03453,
+    0.06087,
+    0.05177,
+    0.01745,
+    0.01122,
+    0.02077,
+    0.05487,
+    0.03565,
+    0.01269,
+    0.03278,
+    0.05652,
+    0.04739,
+    0.05162,
+    0.03454,
+    0.06556,
+    0.05401,
+    0.03506,
+    0.01141,
+    0.01451,
+    0.02918,
+    0.0226,
+    0.03242,
+    0.02162,
+    0.03916
+   ],
+   "rounds": 163632,
+   "accepted": 171603,
+   "proposed": 293700,
+   "rejected": true
+  },
+  "passed": true,
+  "target": {
+   "P0": [
+    0.5,
+    0.3,
+    0.2
+   ],
+   "P": [
+    [
+     0.6,
+     0.3,
+     0.1
+    ],
+    [
+     0.2,
+     0.5,
+     0.3
+    ],
+    [
+     0.3,
+     0.2,
+     0.5
+    ]
+   ]
+  },
+  "draft": {
+   "Q0": [
+    0.2,
+    0.3,
+    0.5
+   ],
+   "Q": [
+    [
+     0.2,
+     0.3,
+     0.5
+    ],
+    [
+     0.5,
+     0.2,
+     0.3
+    ],
+    [
+     0.3,
+     0.5,
+     0.2
+    ]
+   ]
+  }
+ },
+ "real": [
+  {
+   "prompt_id": "GSM8K-0000",
+   "split_prefill_max_abs": 0.025390625,
+   "cache": [
+    {
+     "gamma": 1,
+     "n_tokens": 24,
+     "stop": "cap",
+     "split_vs_full_max_abs": 0.0478515625,
+     "rounds": 13,
+     "accepted": 11,
+     "proposed": 13,
+     "fully_accepted_rounds": 11,
+     "one_token_rounds": 2
+    },
+    {
+     "gamma": 2,
+     "n_tokens": 24,
+     "stop": "cap",
+     "split_vs_full_max_abs": 0.0244140625,
+     "rounds": 10,
+     "accepted": 14,
+     "proposed": 19,
+     "fully_accepted_rounds": 6,
+     "one_token_rounds": 2
+    },
+    {
+     "gamma": 4,
+     "n_tokens": 24,
+     "stop": "cap",
+     "split_vs_full_max_abs": 0.03125,
+     "rounds": 5,
+     "accepted": 20,
+     "proposed": 20,
+     "fully_accepted_rounds": 5,
+     "one_token_rounds": 0
+    }
+   ],
+   "self_speculation_accept_rate": 1.0,
+   "eos_test": {
+    "eos_set_size": 3,
+    "stop": "eos",
+    "n_tokens": 1,
+    "ends_with_eos": true,
+    "no_token_after_eos": true
+   },
+   "cap_test": {
+    "cap": 7,
+    "n_tokens": 7,
+    "stop": "cap"
+   }
+  },
+  {
+   "prompt_id": "GSM8K-0001",
+   "split_prefill_max_abs": 0.0234375,
+   "cache": [
+    {
+     "gamma": 1,
+     "n_tokens": 24,
+     "stop": "cap",
+     "split_vs_full_max_abs": 0.01953125,
+     "rounds": 12,
+     "accepted": 12,
+     "proposed": 12,
+     "fully_accepted_rounds": 12,
+     "one_token_rounds": 0
+    },
+    {
+     "gamma": 2,
+     "n_tokens": 24,
+     "stop": "cap",
+     "split_vs_full_max_abs": 0.0234375,
+     "rounds": 11,
+     "accepted": 14,
+     "proposed": 22,
+     "fully_accepted_rounds": 6,
+     "one_token_rounds": 3
+    },
+    {
+     "gamma": 4,
+     "n_tokens": 24,
+     "stop": "cap",
+     "split_vs_full_max_abs": 0.03515625,
+     "rounds": 6,
+     "accepted": 19,
+     "proposed": 23,
+     "fully_accepted_rounds": 4,
+     "one_token_rounds": 1
+    }
+   ],
+   "self_speculation_accept_rate": 1.0,
+   "eos_test": {
+    "eos_set_size": 2,
+    "stop": "eos",
+    "n_tokens": 1,
+    "ends_with_eos": true,
+    "no_token_after_eos": true
+   },
+   "cap_test": {
+    "cap": 7,
+    "n_tokens": 7,
+    "stop": "cap"
+   }
+  },
+  {
+   "prompt_id": "GSM8K-0002",
+   "split_prefill_max_abs": 0.025390625,
+   "cache": [
+    {
+     "gamma": 1,
+     "n_tokens": 24,
+     "stop": "cap",
+     "split_vs_full_max_abs": 0.015625,
+     "rounds": 12,
+     "accepted": 12,
+     "proposed": 12,
+     "fully_accepted_rounds": 12,
+     "one_token_rounds": 0
+    },
+    {
+     "gamma": 2,
+     "n_tokens": 24,
+     "stop": "cap",
+     "split_vs_full_max_abs": 0.02734375,
+     "rounds": 9,
+     "accepted": 15,
+     "proposed": 18,
+     "fully_accepted_rounds": 7,
+     "one_token_rounds": 1
+    },
+    {
+     "gamma": 4,
+     "n_tokens": 24,
+     "stop": "cap",
+     "split_vs_full_max_abs": 0.0234375,
+     "rounds": 8,
+     "accepted": 16,
+     "proposed": 32,
+     "fully_accepted_rounds": 3,
+     "one_token_rounds": 3
+    }
+   ],
+   "self_speculation_accept_rate": 1.0,
+   "eos_test": {
+    "eos_set_size": 2,
+    "stop": "eos",
+    "n_tokens": 1,
+    "ends_with_eos": true,
+    "no_token_after_eos": true
+   },
+   "cap_test": {
+    "cap": 7,
+    "n_tokens": 7,
+    "stop": "cap"
+   }
+  },
+  {
+   "prompt_id": "GSM8K-0003",
+   "split_prefill_max_abs": 0.0341796875,
+   "cache": [
+    {
+     "gamma": 1,
+     "n_tokens": 24,
+     "stop": "cap",
+     "split_vs_full_max_abs": 0.01953125,
+     "rounds": 14,
+     "accepted": 11,
+     "proposed": 14,
+     "fully_accepted_rounds": 11,
+     "one_token_rounds": 3
+    },
+    {
+     "gamma": 2,
+     "n_tokens": 24,
+     "stop": "cap",
+     "split_vs_full_max_abs": 0.01953125,
+     "rounds": 9,
+     "accepted": 16,
+     "proposed": 18,
+     "fully_accepted_rounds": 8,
+     "one_token_rounds": 1
+    },
+    {
+     "gamma": 4,
+     "n_tokens": 24,
+     "stop": "cap",
+     "split_vs_full_max_abs": 0.03125,
+     "rounds": 6,
+     "accepted": 19,
+     "proposed": 22,
+     "fully_accepted_rounds": 3,
+     "one_token_rounds": 0
+    }
+   ],
+   "self_speculation_accept_rate": 1.0,
+   "eos_test": {
+    "eos_set_size": 3,
+    "stop": "eos",
+    "n_tokens": 1,
+    "ends_with_eos": true,
+    "no_token_after_eos": true
+   },
+   "cap_test": {
+    "cap": 7,
+    "n_tokens": 7,
+    "stop": "cap"
+   }
+  }
+ ],
+ "real_two_token_distribution": {
+  "n": 400,
+  "top_sequences": [
+   [
+    1249,
+    8253
+   ],
+   [
+    1249,
+    11047
+   ],
+   [
+    18315,
+    295
+   ],
+   [
+    10061,
+    594
+   ],
+   [
+    5338,
+    11
+   ],
+   [
+    1249,
+    1477
+   ],
+   [
+    785,
+    77778
+   ],
+   [
+    1249,
+    11625
+   ],
+   [
+    2132,
+    4977
+   ],
+   [
+    39814,
+    11
+   ]
+  ],
+  "target_counts": [
+   209,
+   73,
+   52,
+   33,
+   6,
+   8,
+   1,
+   1,
+   2,
+   2,
+   13
+  ],
+  "spec_counts": [
+   205,
+   72,
+   52,
+   34,
+   8,
+   6,
+   5,
+   3,
+   1,
+   0,
+   14
+  ],
+  "p_value": 0.7562860470220869
+ }
+}

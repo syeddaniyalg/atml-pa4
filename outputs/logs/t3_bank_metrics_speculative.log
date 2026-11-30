@@ -1,0 +1,4 @@
+$ /usr/bin/python3 -m atml.task3 bank-metrics --name speculative
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796026776.918203     674 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+bank metrics speculative:   0%|                                                                                                                             | 0/120 [00:00<?, ?it/s]bank metrics speculative:  64%|████████████████████████████████████████████████████████▍                               | 77/120 [00:20<00:11,  3.83it/s, prompt=SHORT-familiar-0016]bank metrics speculative: 100%|████████████████████████████████████████████████████████████████████████████████████████| 120/120 [00:30<00:00,  3.97it/s, prompt=SHORT-shifted-0029]

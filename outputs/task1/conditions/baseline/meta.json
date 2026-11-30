@@ -1,0 +1,1006 @@
+{
+ "cond": "baseline",
+ "kind": "dense",
+ "compression_seconds": 6.198883056640625e-06,
+ "nonzero": {
+  "nonzero": 1310192798,
+  "numel": 1310195712,
+  "sparsity": 2.224095204450549e-06,
+  "per_unit": {
+   "model.layers.0.self_attn.q_proj": {
+    "nonzero": 2359291,
+    "numel": 2359296,
+    "sparsity": 2.119276258705227e-06
+   },
+   "model.layers.0.self_attn.k_proj": {
+    "nonzero": 393215,
+    "numel": 393216,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.0.self_attn.v_proj": {
+    "nonzero": 393212,
+    "numel": 393216,
+    "sparsity": 1.017252604162966e-05
+   },
+   "model.layers.0.self_attn.o_proj": {
+    "nonzero": 2359293,
+    "numel": 2359296,
+    "sparsity": 1.2715657552453408e-06
+   },
+   "model.layers.0.mlp.gate_proj": {
+    "nonzero": 13762541,
+    "numel": 13762560,
+    "sparsity": 1.3805571056346722e-06
+   },
+   "model.layers.0.mlp.up_proj": {
+    "nonzero": 13762531,
+    "numel": 13762560,
+    "sparsity": 2.107166108600289e-06
+   },
+   "model.layers.0.mlp.down_proj": {
+    "nonzero": 13762536,
+    "numel": 13762560,
+    "sparsity": 1.7438616071174806e-06
+   },
+   "model.layers.1.self_attn.q_proj": {
+    "nonzero": 2359290,
+    "numel": 2359296,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.1.self_attn.k_proj": {
+    "nonzero": 393215,
+    "numel": 393216,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.1.self_attn.v_proj": {
+    "nonzero": 393215,
+    "numel": 393216,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.1.self_attn.o_proj": {
+    "nonzero": 2359295,
+    "numel": 2359296,
+    "sparsity": 4.2385525178545436e-07
+   },
+   "model.layers.1.mlp.gate_proj": {
+    "nonzero": 13762540,
+    "numel": 13762560,
+    "sparsity": 1.4532180059312338e-06
+   },
+   "model.layers.1.mlp.up_proj": {
+    "nonzero": 13762527,
+    "numel": 13762560,
+    "sparsity": 2.397809709786536e-06
+   },
+   "model.layers.1.mlp.down_proj": {
+    "nonzero": 13762530,
+    "numel": 13762560,
+    "sparsity": 2.1798270088968508e-06
+   },
+   "model.layers.2.self_attn.q_proj": {
+    "nonzero": 2359292,
+    "numel": 2359296,
+    "sparsity": 1.6954210069197728e-06
+   },
+   "model.layers.2.self_attn.k_proj": {
+    "nonzero": 393215,
+    "numel": 393216,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.2.self_attn.v_proj": {
+    "nonzero": 393215,
+    "numel": 393216,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.2.self_attn.o_proj": {
+    "nonzero": 2359290,
+    "numel": 2359296,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.2.mlp.gate_proj": {
+    "nonzero": 13762528,
+    "numel": 13762560,
+    "sparsity": 2.325148809489974e-06
+   },
+   "model.layers.2.mlp.up_proj": {
+    "nonzero": 13762538,
+    "numel": 13762560,
+    "sparsity": 1.5985398065243572e-06
+   },
+   "model.layers.2.mlp.down_proj": {
+    "nonzero": 13762535,
+    "numel": 13762560,
+    "sparsity": 1.8165225074140423e-06
+   },
+   "model.layers.3.self_attn.q_proj": {
+    "nonzero": 2359293,
+    "numel": 2359296,
+    "sparsity": 1.2715657552453408e-06
+   },
+   "model.layers.3.self_attn.k_proj": {
+    "nonzero": 393215,
+    "numel": 393216,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.3.self_attn.v_proj": {
+    "nonzero": 393214,
+    "numel": 393216,
+    "sparsity": 5.086263020870341e-06
+   },
+   "model.layers.3.self_attn.o_proj": {
+    "nonzero": 2359290,
+    "numel": 2359296,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.3.mlp.gate_proj": {
+    "nonzero": 13762538,
+    "numel": 13762560,
+    "sparsity": 1.5985398065243572e-06
+   },
+   "model.layers.3.mlp.up_proj": {
+    "nonzero": 13762526,
+    "numel": 13762560,
+    "sparsity": 2.4704706100830975e-06
+   },
+   "model.layers.3.mlp.down_proj": {
+    "nonzero": 13762538,
+    "numel": 13762560,
+    "sparsity": 1.5985398065243572e-06
+   },
+   "model.layers.4.self_attn.q_proj": {
+    "nonzero": 2359293,
+    "numel": 2359296,
+    "sparsity": 1.2715657552453408e-06
+   },
+   "model.layers.4.self_attn.k_proj": {
+    "nonzero": 393216,
+    "numel": 393216,
+    "sparsity": 0.0
+   },
+   "model.layers.4.self_attn.v_proj": {
+    "nonzero": 393216,
+    "numel": 393216,
+    "sparsity": 0.0
+   },
+   "model.layers.4.self_attn.o_proj": {
+    "nonzero": 2359289,
+    "numel": 2359296,
+    "sparsity": 2.9669867621651136e-06
+   },
+   "model.layers.4.mlp.gate_proj": {
+    "nonzero": 13762527,
+    "numel": 13762560,
+    "sparsity": 2.397809709786536e-06
+   },
+   "model.layers.4.mlp.up_proj": {
+    "nonzero": 13762536,
+    "numel": 13762560,
+    "sparsity": 1.7438616071174806e-06
+   },
+   "model.layers.4.mlp.down_proj": {
+    "nonzero": 13762535,
+    "numel": 13762560,
+    "sparsity": 1.8165225074140423e-06
+   },
+   "model.layers.5.self_attn.q_proj": {
+    "nonzero": 2359294,
+    "numel": 2359296,
+    "sparsity": 8.477105034598864e-07
+   },
+   "model.layers.5.self_attn.k_proj": {
+    "nonzero": 393215,
+    "numel": 393216,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.5.self_attn.v_proj": {
+    "nonzero": 393216,
+    "numel": 393216,
+    "sparsity": 0.0
+   },
+   "model.layers.5.self_attn.o_proj": {
+    "nonzero": 2359291,
+    "numel": 2359296,
+    "sparsity": 2.119276258705227e-06
+   },
+   "model.layers.5.mlp.gate_proj": {
+    "nonzero": 13762536,
+    "numel": 13762560,
+    "sparsity": 1.7438616071174806e-06
+   },
+   "model.layers.5.mlp.up_proj": {
+    "nonzero": 13762534,
+    "numel": 13762560,
+    "sparsity": 1.889183407710604e-06
+   },
+   "model.layers.5.mlp.down_proj": {
+    "nonzero": 13762532,
+    "numel": 13762560,
+    "sparsity": 2.0345052083037274e-06
+   },
+   "model.layers.6.self_attn.q_proj": {
+    "nonzero": 2359291,
+    "numel": 2359296,
+    "sparsity": 2.119276258705227e-06
+   },
+   "model.layers.6.self_attn.k_proj": {
+    "nonzero": 393216,
+    "numel": 393216,
+    "sparsity": 0.0
+   },
+   "model.layers.6.self_attn.v_proj": {
+    "nonzero": 393216,
+    "numel": 393216,
+    "sparsity": 0.0
+   },
+   "model.layers.6.self_attn.o_proj": {
+    "nonzero": 2359288,
+    "numel": 2359296,
+    "sparsity": 3.3908420138395456e-06
+   },
+   "model.layers.6.mlp.gate_proj": {
+    "nonzero": 13762532,
+    "numel": 13762560,
+    "sparsity": 2.0345052083037274e-06
+   },
+   "model.layers.6.mlp.up_proj": {
+    "nonzero": 13762535,
+    "numel": 13762560,
+    "sparsity": 1.8165225074140423e-06
+   },
+   "model.layers.6.mlp.down_proj": {
+    "nonzero": 13762531,
+    "numel": 13762560,
+    "sparsity": 2.107166108600289e-06
+   },
+   "model.layers.7.self_attn.q_proj": {
+    "nonzero": 2359290,
+    "numel": 2359296,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.7.self_attn.k_proj": {
+    "nonzero": 393216,
+    "numel": 393216,
+    "sparsity": 0.0
+   },
+   "model.layers.7.self_attn.v_proj": {
+    "nonzero": 393216,
+    "numel": 393216,
+    "sparsity": 0.0
+   },
+   "model.layers.7.self_attn.o_proj": {
+    "nonzero": 2359286,
+    "numel": 2359296,
+    "sparsity": 4.238552517410454e-06
+   },
+   "model.layers.7.mlp.gate_proj": {
+    "nonzero": 13762521,
+    "numel": 13762560,
+    "sparsity": 2.833775111565906e-06
+   },
+   "model.layers.7.mlp.up_proj": {
+    "nonzero": 13762526,
+    "numel": 13762560,
+    "sparsity": 2.4704706100830975e-06
+   },
+   "model.layers.7.mlp.down_proj": {
+    "nonzero": 13762537,
+    "numel": 13762560,
+    "sparsity": 1.671200706820919e-06
+   },
+   "model.layers.8.self_attn.q_proj": {
+    "nonzero": 2359290,
+    "numel": 2359296,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.8.self_attn.k_proj": {
+    "nonzero": 393216,
+    "numel": 393216,
+    "sparsity": 0.0
+   },
+   "model.layers.8.self_attn.v_proj": {
+    "nonzero": 393216,
+    "numel": 393216,
+    "sparsity": 0.0
+   },
+   "model.layers.8.self_attn.o_proj": {
+    "nonzero": 2359292,
+    "numel": 2359296,
+    "sparsity": 1.6954210069197728e-06
+   },
+   "model.layers.8.mlp.gate_proj": {
+    "nonzero": 13762528,
+    "numel": 13762560,
+    "sparsity": 2.325148809489974e-06
+   },
+   "model.layers.8.mlp.up_proj": {
+    "nonzero": 13762522,
+    "numel": 13762560,
+    "sparsity": 2.7611142112693443e-06
+   },
+   "model.layers.8.mlp.down_proj": {
+    "nonzero": 13762535,
+    "numel": 13762560,
+    "sparsity": 1.8165225074140423e-06
+   },
+   "model.layers.9.self_attn.q_proj": {
+    "nonzero": 2359291,
+    "numel": 2359296,
+    "sparsity": 2.119276258705227e-06
+   },
+   "model.layers.9.self_attn.k_proj": {
+    "nonzero": 393216,
+    "numel": 393216,
+    "sparsity": 0.0
+   },
+   "model.layers.9.self_attn.v_proj": {
+    "nonzero": 393213,
+    "numel": 393216,
+    "sparsity": 7.62939453125e-06
+   },
+   "model.layers.9.self_attn.o_proj": {
+    "nonzero": 2359292,
+    "numel": 2359296,
+    "sparsity": 1.6954210069197728e-06
+   },
+   "model.layers.9.mlp.gate_proj": {
+    "nonzero": 13762526,
+    "numel": 13762560,
+    "sparsity": 2.4704706100830975e-06
+   },
+   "model.layers.9.mlp.up_proj": {
+    "nonzero": 13762531,
+    "numel": 13762560,
+    "sparsity": 2.107166108600289e-06
+   },
+   "model.layers.9.mlp.down_proj": {
+    "nonzero": 13762528,
+    "numel": 13762560,
+    "sparsity": 2.325148809489974e-06
+   },
+   "model.layers.10.self_attn.q_proj": {
+    "nonzero": 2359291,
+    "numel": 2359296,
+    "sparsity": 2.119276258705227e-06
+   },
+   "model.layers.10.self_attn.k_proj": {
+    "nonzero": 393216,
+    "numel": 393216,
+    "sparsity": 0.0
+   },
+   "model.layers.10.self_attn.v_proj": {
+    "nonzero": 393216,
+    "numel": 393216,
+    "sparsity": 0.0
+   },
+   "model.layers.10.self_attn.o_proj": {
+    "nonzero": 2359292,
+    "numel": 2359296,
+    "sparsity": 1.6954210069197728e-06
+   },
+   "model.layers.10.mlp.gate_proj": {
+    "nonzero": 13762537,
+    "numel": 13762560,
+    "sparsity": 1.671200706820919e-06
+   },
+   "model.layers.10.mlp.up_proj": {
+    "nonzero": 13762537,
+    "numel": 13762560,
+    "sparsity": 1.671200706820919e-06
+   },
+   "model.layers.10.mlp.down_proj": {
+    "nonzero": 13762529,
+    "numel": 13762560,
+    "sparsity": 2.2524879091934125e-06
+   },
+   "model.layers.11.self_attn.q_proj": {
+    "nonzero": 2359289,
+    "numel": 2359296,
+    "sparsity": 2.9669867621651136e-06
+   },
+   "model.layers.11.self_attn.k_proj": {
+    "nonzero": 393214,
+    "numel": 393216,
+    "sparsity": 5.086263020870341e-06
+   },
+   "model.layers.11.self_attn.v_proj": {
+    "nonzero": 393213,
+    "numel": 393216,
+    "sparsity": 7.62939453125e-06
+   },
+   "model.layers.11.self_attn.o_proj": {
+    "nonzero": 2359294,
+    "numel": 2359296,
+    "sparsity": 8.477105034598864e-07
+   },
+   "model.layers.11.mlp.gate_proj": {
+    "nonzero": 13762525,
+    "numel": 13762560,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.11.mlp.up_proj": {
+    "nonzero": 13762534,
+    "numel": 13762560,
+    "sparsity": 1.889183407710604e-06
+   },
+   "model.layers.11.mlp.down_proj": {
+    "nonzero": 13762526,
+    "numel": 13762560,
+    "sparsity": 2.4704706100830975e-06
+   },
+   "model.layers.12.self_attn.q_proj": {
+    "nonzero": 2359291,
+    "numel": 2359296,
+    "sparsity": 2.119276258705227e-06
+   },
+   "model.layers.12.self_attn.k_proj": {
+    "nonzero": 393214,
+    "numel": 393216,
+    "sparsity": 5.086263020870341e-06
+   },
+   "model.layers.12.self_attn.v_proj": {
+    "nonzero": 393216,
+    "numel": 393216,
+    "sparsity": 0.0
+   },
+   "model.layers.12.self_attn.o_proj": {
+    "nonzero": 2359291,
+    "numel": 2359296,
+    "sparsity": 2.119276258705227e-06
+   },
+   "model.layers.12.mlp.gate_proj": {
+    "nonzero": 13762527,
+    "numel": 13762560,
+    "sparsity": 2.397809709786536e-06
+   },
+   "model.layers.12.mlp.up_proj": {
+    "nonzero": 13762528,
+    "numel": 13762560,
+    "sparsity": 2.325148809489974e-06
+   },
+   "model.layers.12.mlp.down_proj": {
+    "nonzero": 13762523,
+    "numel": 13762560,
+    "sparsity": 2.6884533109727826e-06
+   },
+   "model.layers.13.self_attn.q_proj": {
+    "nonzero": 2359292,
+    "numel": 2359296,
+    "sparsity": 1.6954210069197728e-06
+   },
+   "model.layers.13.self_attn.k_proj": {
+    "nonzero": 393215,
+    "numel": 393216,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.13.self_attn.v_proj": {
+    "nonzero": 393215,
+    "numel": 393216,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.13.self_attn.o_proj": {
+    "nonzero": 2359288,
+    "numel": 2359296,
+    "sparsity": 3.3908420138395456e-06
+   },
+   "model.layers.13.mlp.gate_proj": {
+    "nonzero": 13762518,
+    "numel": 13762560,
+    "sparsity": 3.051757812455591e-06
+   },
+   "model.layers.13.mlp.up_proj": {
+    "nonzero": 13762533,
+    "numel": 13762560,
+    "sparsity": 1.9618443080071657e-06
+   },
+   "model.layers.13.mlp.down_proj": {
+    "nonzero": 13762530,
+    "numel": 13762560,
+    "sparsity": 2.1798270088968508e-06
+   },
+   "model.layers.14.self_attn.q_proj": {
+    "nonzero": 2359286,
+    "numel": 2359296,
+    "sparsity": 4.238552517410454e-06
+   },
+   "model.layers.14.self_attn.k_proj": {
+    "nonzero": 393214,
+    "numel": 393216,
+    "sparsity": 5.086263020870341e-06
+   },
+   "model.layers.14.self_attn.v_proj": {
+    "nonzero": 393215,
+    "numel": 393216,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.14.self_attn.o_proj": {
+    "nonzero": 2359293,
+    "numel": 2359296,
+    "sparsity": 1.2715657552453408e-06
+   },
+   "model.layers.14.mlp.gate_proj": {
+    "nonzero": 13762520,
+    "numel": 13762560,
+    "sparsity": 2.9064360118624677e-06
+   },
+   "model.layers.14.mlp.up_proj": {
+    "nonzero": 13762531,
+    "numel": 13762560,
+    "sparsity": 2.107166108600289e-06
+   },
+   "model.layers.14.mlp.down_proj": {
+    "nonzero": 13762518,
+    "numel": 13762560,
+    "sparsity": 3.051757812455591e-06
+   },
+   "model.layers.15.self_attn.q_proj": {
+    "nonzero": 2359289,
+    "numel": 2359296,
+    "sparsity": 2.9669867621651136e-06
+   },
+   "model.layers.15.self_attn.k_proj": {
+    "nonzero": 393215,
+    "numel": 393216,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.15.self_attn.v_proj": {
+    "nonzero": 393216,
+    "numel": 393216,
+    "sparsity": 0.0
+   },
+   "model.layers.15.self_attn.o_proj": {
+    "nonzero": 2359294,
+    "numel": 2359296,
+    "sparsity": 8.477105034598864e-07
+   },
+   "model.layers.15.mlp.gate_proj": {
+    "nonzero": 13762529,
+    "numel": 13762560,
+    "sparsity": 2.2524879091934125e-06
+   },
+   "model.layers.15.mlp.up_proj": {
+    "nonzero": 13762526,
+    "numel": 13762560,
+    "sparsity": 2.4704706100830975e-06
+   },
+   "model.layers.15.mlp.down_proj": {
+    "nonzero": 13762519,
+    "numel": 13762560,
+    "sparsity": 2.9790969121590294e-06
+   },
+   "model.layers.16.self_attn.q_proj": {
+    "nonzero": 2359290,
+    "numel": 2359296,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.16.self_attn.k_proj": {
+    "nonzero": 393214,
+    "numel": 393216,
+    "sparsity": 5.086263020870341e-06
+   },
+   "model.layers.16.self_attn.v_proj": {
+    "nonzero": 393216,
+    "numel": 393216,
+    "sparsity": 0.0
+   },
+   "model.layers.16.self_attn.o_proj": {
+    "nonzero": 2359291,
+    "numel": 2359296,
+    "sparsity": 2.119276258705227e-06
+   },
+   "model.layers.16.mlp.gate_proj": {
+    "nonzero": 13762533,
+    "numel": 13762560,
+    "sparsity": 1.9618443080071657e-06
+   },
+   "model.layers.16.mlp.up_proj": {
+    "nonzero": 13762525,
+    "numel": 13762560,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.16.mlp.down_proj": {
+    "nonzero": 13762517,
+    "numel": 13762560,
+    "sparsity": 3.1244187127521528e-06
+   },
+   "model.layers.17.self_attn.q_proj": {
+    "nonzero": 2359295,
+    "numel": 2359296,
+    "sparsity": 4.2385525178545436e-07
+   },
+   "model.layers.17.self_attn.k_proj": {
+    "nonzero": 393216,
+    "numel": 393216,
+    "sparsity": 0.0
+   },
+   "model.layers.17.self_attn.v_proj": {
+    "nonzero": 393215,
+    "numel": 393216,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.17.self_attn.o_proj": {
+    "nonzero": 2359292,
+    "numel": 2359296,
+    "sparsity": 1.6954210069197728e-06
+   },
+   "model.layers.17.mlp.gate_proj": {
+    "nonzero": 13762523,
+    "numel": 13762560,
+    "sparsity": 2.6884533109727826e-06
+   },
+   "model.layers.17.mlp.up_proj": {
+    "nonzero": 13762535,
+    "numel": 13762560,
+    "sparsity": 1.8165225074140423e-06
+   },
+   "model.layers.17.mlp.down_proj": {
+    "nonzero": 13762530,
+    "numel": 13762560,
+    "sparsity": 2.1798270088968508e-06
+   },
+   "model.layers.18.self_attn.q_proj": {
+    "nonzero": 2359288,
+    "numel": 2359296,
+    "sparsity": 3.3908420138395456e-06
+   },
+   "model.layers.18.self_attn.k_proj": {
+    "nonzero": 393213,
+    "numel": 393216,
+    "sparsity": 7.62939453125e-06
+   },
+   "model.layers.18.self_attn.v_proj": {
+    "nonzero": 393216,
+    "numel": 393216,
+    "sparsity": 0.0
+   },
+   "model.layers.18.self_attn.o_proj": {
+    "nonzero": 2359291,
+    "numel": 2359296,
+    "sparsity": 2.119276258705227e-06
+   },
+   "model.layers.18.mlp.gate_proj": {
+    "nonzero": 13762516,
+    "numel": 13762560,
+    "sparsity": 3.1970796130487145e-06
+   },
+   "model.layers.18.mlp.up_proj": {
+    "nonzero": 13762524,
+    "numel": 13762560,
+    "sparsity": 2.615792410676221e-06
+   },
+   "model.layers.18.mlp.down_proj": {
+    "nonzero": 13762533,
+    "numel": 13762560,
+    "sparsity": 1.9618443080071657e-06
+   },
+   "model.layers.19.self_attn.q_proj": {
+    "nonzero": 2359293,
+    "numel": 2359296,
+    "sparsity": 1.2715657552453408e-06
+   },
+   "model.layers.19.self_attn.k_proj": {
+    "nonzero": 393213,
+    "numel": 393216,
+    "sparsity": 7.62939453125e-06
+   },
+   "model.layers.19.self_attn.v_proj": {
+    "nonzero": 393216,
+    "numel": 393216,
+    "sparsity": 0.0
+   },
+   "model.layers.19.self_attn.o_proj": {
+    "nonzero": 2359293,
+    "numel": 2359296,
+    "sparsity": 1.2715657552453408e-06
+   },
+   "model.layers.19.mlp.gate_proj": {
+    "nonzero": 13762525,
+    "numel": 13762560,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.19.mlp.up_proj": {
+    "nonzero": 13762528,
+    "numel": 13762560,
+    "sparsity": 2.325148809489974e-06
+   },
+   "model.layers.19.mlp.down_proj": {
+    "nonzero": 13762527,
+    "numel": 13762560,
+    "sparsity": 2.397809709786536e-06
+   },
+   "model.layers.20.self_attn.q_proj": {
+    "nonzero": 2359287,
+    "numel": 2359296,
+    "sparsity": 3.814697265625e-06
+   },
+   "model.layers.20.self_attn.k_proj": {
+    "nonzero": 393216,
+    "numel": 393216,
+    "sparsity": 0.0
+   },
+   "model.layers.20.self_attn.v_proj": {
+    "nonzero": 393215,
+    "numel": 393216,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.20.self_attn.o_proj": {
+    "nonzero": 2359286,
+    "numel": 2359296,
+    "sparsity": 4.238552517410454e-06
+   },
+   "model.layers.20.mlp.gate_proj": {
+    "nonzero": 13762518,
+    "numel": 13762560,
+    "sparsity": 3.051757812455591e-06
+   },
+   "model.layers.20.mlp.up_proj": {
+    "nonzero": 13762533,
+    "numel": 13762560,
+    "sparsity": 1.9618443080071657e-06
+   },
+   "model.layers.20.mlp.down_proj": {
+    "nonzero": 13762541,
+    "numel": 13762560,
+    "sparsity": 1.3805571056346722e-06
+   },
+   "model.layers.21.self_attn.q_proj": {
+    "nonzero": 2359287,
+    "numel": 2359296,
+    "sparsity": 3.814697265625e-06
+   },
+   "model.layers.21.self_attn.k_proj": {
+    "nonzero": 393215,
+    "numel": 393216,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.21.self_attn.v_proj": {
+    "nonzero": 393215,
+    "numel": 393216,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.21.self_attn.o_proj": {
+    "nonzero": 2359293,
+    "numel": 2359296,
+    "sparsity": 1.2715657552453408e-06
+   },
+   "model.layers.21.mlp.gate_proj": {
+    "nonzero": 13762522,
+    "numel": 13762560,
+    "sparsity": 2.7611142112693443e-06
+   },
+   "model.layers.21.mlp.up_proj": {
+    "nonzero": 13762537,
+    "numel": 13762560,
+    "sparsity": 1.671200706820919e-06
+   },
+   "model.layers.21.mlp.down_proj": {
+    "nonzero": 13762532,
+    "numel": 13762560,
+    "sparsity": 2.0345052083037274e-06
+   },
+   "model.layers.22.self_attn.q_proj": {
+    "nonzero": 2359286,
+    "numel": 2359296,
+    "sparsity": 4.238552517410454e-06
+   },
+   "model.layers.22.self_attn.k_proj": {
+    "nonzero": 393214,
+    "numel": 393216,
+    "sparsity": 5.086263020870341e-06
+   },
+   "model.layers.22.self_attn.v_proj": {
+    "nonzero": 393213,
+    "numel": 393216,
+    "sparsity": 7.62939453125e-06
+   },
+   "model.layers.22.self_attn.o_proj": {
+    "nonzero": 2359292,
+    "numel": 2359296,
+    "sparsity": 1.6954210069197728e-06
+   },
+   "model.layers.22.mlp.gate_proj": {
+    "nonzero": 13762530,
+    "numel": 13762560,
+    "sparsity": 2.1798270088968508e-06
+   },
+   "model.layers.22.mlp.up_proj": {
+    "nonzero": 13762523,
+    "numel": 13762560,
+    "sparsity": 2.6884533109727826e-06
+   },
+   "model.layers.22.mlp.down_proj": {
+    "nonzero": 13762532,
+    "numel": 13762560,
+    "sparsity": 2.0345052083037274e-06
+   },
+   "model.layers.23.self_attn.q_proj": {
+    "nonzero": 2359285,
+    "numel": 2359296,
+    "sparsity": 4.662407769084886e-06
+   },
+   "model.layers.23.self_attn.k_proj": {
+    "nonzero": 393213,
+    "numel": 393216,
+    "sparsity": 7.62939453125e-06
+   },
+   "model.layers.23.self_attn.v_proj": {
+    "nonzero": 393215,
+    "numel": 393216,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.23.self_attn.o_proj": {
+    "nonzero": 2359293,
+    "numel": 2359296,
+    "sparsity": 1.2715657552453408e-06
+   },
+   "model.layers.23.mlp.gate_proj": {
+    "nonzero": 13762518,
+    "numel": 13762560,
+    "sparsity": 3.051757812455591e-06
+   },
+   "model.layers.23.mlp.up_proj": {
+    "nonzero": 13762533,
+    "numel": 13762560,
+    "sparsity": 1.9618443080071657e-06
+   },
+   "model.layers.23.mlp.down_proj": {
+    "nonzero": 13762538,
+    "numel": 13762560,
+    "sparsity": 1.5985398065243572e-06
+   },
+   "model.layers.24.self_attn.q_proj": {
+    "nonzero": 2359294,
+    "numel": 2359296,
+    "sparsity": 8.477105034598864e-07
+   },
+   "model.layers.24.self_attn.k_proj": {
+    "nonzero": 393215,
+    "numel": 393216,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.24.self_attn.v_proj": {
+    "nonzero": 393215,
+    "numel": 393216,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.24.self_attn.o_proj": {
+    "nonzero": 2359292,
+    "numel": 2359296,
+    "sparsity": 1.6954210069197728e-06
+   },
+   "model.layers.24.mlp.gate_proj": {
+    "nonzero": 13762523,
+    "numel": 13762560,
+    "sparsity": 2.6884533109727826e-06
+   },
+   "model.layers.24.mlp.up_proj": {
+    "nonzero": 13762530,
+    "numel": 13762560,
+    "sparsity": 2.1798270088968508e-06
+   },
+   "model.layers.24.mlp.down_proj": {
+    "nonzero": 13762534,
+    "numel": 13762560,
+    "sparsity": 1.889183407710604e-06
+   },
+   "model.layers.25.self_attn.q_proj": {
+    "nonzero": 2359285,
+    "numel": 2359296,
+    "sparsity": 4.662407769084886e-06
+   },
+   "model.layers.25.self_attn.k_proj": {
+    "nonzero": 393216,
+    "numel": 393216,
+    "sparsity": 0.0
+   },
+   "model.layers.25.self_attn.v_proj": {
+    "nonzero": 393215,
+    "numel": 393216,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.25.self_attn.o_proj": {
+    "nonzero": 2359293,
+    "numel": 2359296,
+    "sparsity": 1.2715657552453408e-06
+   },
+   "model.layers.25.mlp.gate_proj": {
+    "nonzero": 13762528,
+    "numel": 13762560,
+    "sparsity": 2.325148809489974e-06
+   },
+   "model.layers.25.mlp.up_proj": {
+    "nonzero": 13762534,
+    "numel": 13762560,
+    "sparsity": 1.889183407710604e-06
+   },
+   "model.layers.25.mlp.down_proj": {
+    "nonzero": 13762531,
+    "numel": 13762560,
+    "sparsity": 2.107166108600289e-06
+   },
+   "model.layers.26.self_attn.q_proj": {
+    "nonzero": 2359282,
+    "numel": 2359296,
+    "sparsity": 5.933973524330227e-06
+   },
+   "model.layers.26.self_attn.k_proj": {
+    "nonzero": 393216,
+    "numel": 393216,
+    "sparsity": 0.0
+   },
+   "model.layers.26.self_attn.v_proj": {
+    "nonzero": 393216,
+    "numel": 393216,
+    "sparsity": 0.0
+   },
+   "model.layers.26.self_attn.o_proj": {
+    "nonzero": 2359296,
+    "numel": 2359296,
+    "sparsity": 0.0
+   },
+   "model.layers.26.mlp.gate_proj": {
+    "nonzero": 13762519,
+    "numel": 13762560,
+    "sparsity": 2.9790969121590294e-06
+   },
+   "model.layers.26.mlp.up_proj": {
+    "nonzero": 13762532,
+    "numel": 13762560,
+    "sparsity": 2.0345052083037274e-06
+   },
+   "model.layers.26.mlp.down_proj": {
+    "nonzero": 13762532,
+    "numel": 13762560,
+    "sparsity": 2.0345052083037274e-06
+   },
+   "model.layers.27.self_attn.q_proj": {
+    "nonzero": 2359289,
+    "numel": 2359296,
+    "sparsity": 2.9669867621651136e-06
+   },
+   "model.layers.27.self_attn.k_proj": {
+    "nonzero": 393215,
+    "numel": 393216,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.27.self_attn.v_proj": {
+    "nonzero": 393215,
+    "numel": 393216,
+    "sparsity": 2.5431315103796592e-06
+   },
+   "model.layers.27.self_attn.o_proj": {
+    "nonzero": 2359291,
+    "numel": 2359296,
+    "sparsity": 2.119276258705227e-06
+   },
+   "model.layers.27.mlp.gate_proj": {
+    "nonzero": 13762535,
+    "numel": 13762560,
+    "sparsity": 1.8165225074140423e-06
+   },
+   "model.layers.27.mlp.up_proj": {
+    "nonzero": 13762531,
+    "numel": 13762560,
+    "sparsity": 2.107166108600289e-06
+   },
+   "model.layers.27.mlp.down_proj": {
+    "nonzero": 13762530,
+    "numel": 13762560,
+    "sparsity": 2.1798270088968508e-06
+   }
+  }
+ },
+ "storage_dense": {
+  "kind": "dense_fp16",
+  "eligible_bytes": 2620391424,
+  "uncompressed_bytes": 467037184,
+  "total_bytes": 3087428608,
+  "nominal_bits_per_eligible": 16.0
+ },
+ "storage": {
+  "kind": "dense_fp16",
+  "eligible_bytes": 2620391424,
+  "uncompressed_bytes": 467037184,
+  "total_bytes": 3087428608,
+  "nominal_bits_per_eligible": 16.0
+ }
+}

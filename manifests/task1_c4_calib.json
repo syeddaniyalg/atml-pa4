@@ -1,0 +1,647 @@
+{
+ "seed": 6304,
+ "note": "ID-only manifests derived from the course atml-pa4-datasets locked manifests",
+ "split": "C4 train calib",
+ "items": [
+  {
+   "id": "c4train-60",
+   "source_row": 60,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-136",
+   "source_row": 136,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-150",
+   "source_row": 150,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-162",
+   "source_row": 162,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-164",
+   "source_row": 164,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-174",
+   "source_row": 174,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-186",
+   "source_row": 186,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-237",
+   "source_row": 237,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-257",
+   "source_row": 257,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-258",
+   "source_row": 258,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-301",
+   "source_row": 301,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-310",
+   "source_row": 310,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-342",
+   "source_row": 342,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-344",
+   "source_row": 344,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-356",
+   "source_row": 356,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-400",
+   "source_row": 400,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-414",
+   "source_row": 414,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-441",
+   "source_row": 441,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-449",
+   "source_row": 449,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-489",
+   "source_row": 489,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-512",
+   "source_row": 512,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-560",
+   "source_row": 560,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-599",
+   "source_row": 599,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-606",
+   "source_row": 606,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-637",
+   "source_row": 637,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-714",
+   "source_row": 714,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-732",
+   "source_row": 732,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-773",
+   "source_row": 773,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-819",
+   "source_row": 819,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-831",
+   "source_row": 831,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-834",
+   "source_row": 834,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-851",
+   "source_row": 851,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-871",
+   "source_row": 871,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-872",
+   "source_row": 872,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-888",
+   "source_row": 888,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1045",
+   "source_row": 1045,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1055",
+   "source_row": 1055,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1076",
+   "source_row": 1076,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1111",
+   "source_row": 1111,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1149",
+   "source_row": 1149,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1150",
+   "source_row": 1150,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1155",
+   "source_row": 1155,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1165",
+   "source_row": 1165,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1167",
+   "source_row": 1167,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1173",
+   "source_row": 1173,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1194",
+   "source_row": 1194,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1221",
+   "source_row": 1221,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1236",
+   "source_row": 1236,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1237",
+   "source_row": 1237,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1382",
+   "source_row": 1382,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1410",
+   "source_row": 1410,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1467",
+   "source_row": 1467,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1471",
+   "source_row": 1471,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1488",
+   "source_row": 1488,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1535",
+   "source_row": 1535,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1539",
+   "source_row": 1539,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1542",
+   "source_row": 1542,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1574",
+   "source_row": 1574,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1606",
+   "source_row": 1606,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1612",
+   "source_row": 1612,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1615",
+   "source_row": 1615,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1659",
+   "source_row": 1659,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1670",
+   "source_row": 1670,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1682",
+   "source_row": 1682,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1697",
+   "source_row": 1697,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1732",
+   "source_row": 1732,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1761",
+   "source_row": 1761,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1830",
+   "source_row": 1830,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1870",
+   "source_row": 1870,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1909",
+   "source_row": 1909,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1936",
+   "source_row": 1936,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-1939",
+   "source_row": 1939,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2008",
+   "source_row": 2008,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2033",
+   "source_row": 2033,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2035",
+   "source_row": 2035,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2045",
+   "source_row": 2045,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2149",
+   "source_row": 2149,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2153",
+   "source_row": 2153,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2154",
+   "source_row": 2154,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2162",
+   "source_row": 2162,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2189",
+   "source_row": 2189,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2197",
+   "source_row": 2197,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2228",
+   "source_row": 2228,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2240",
+   "source_row": 2240,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2247",
+   "source_row": 2247,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2280",
+   "source_row": 2280,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2329",
+   "source_row": 2329,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2341",
+   "source_row": 2341,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2346",
+   "source_row": 2346,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2353",
+   "source_row": 2353,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2383",
+   "source_row": 2383,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2385",
+   "source_row": 2385,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2387",
+   "source_row": 2387,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2407",
+   "source_row": 2407,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2503",
+   "source_row": 2503,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2525",
+   "source_row": 2525,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2574",
+   "source_row": 2574,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2608",
+   "source_row": 2608,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2612",
+   "source_row": 2612,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2653",
+   "source_row": 2653,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2682",
+   "source_row": 2682,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2695",
+   "source_row": 2695,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2727",
+   "source_row": 2727,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2736",
+   "source_row": 2736,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2812",
+   "source_row": 2812,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2820",
+   "source_row": 2820,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2883",
+   "source_row": 2883,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2919",
+   "source_row": 2919,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2948",
+   "source_row": 2948,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-2957",
+   "source_row": 2957,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3036",
+   "source_row": 3036,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3064",
+   "source_row": 3064,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3122",
+   "source_row": 3122,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3175",
+   "source_row": 3175,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3201",
+   "source_row": 3201,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3206",
+   "source_row": 3206,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3219",
+   "source_row": 3219,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3239",
+   "source_row": 3239,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3292",
+   "source_row": 3292,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3297",
+   "source_row": 3297,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3323",
+   "source_row": 3323,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3326",
+   "source_row": 3326,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3353",
+   "source_row": 3353,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3383",
+   "source_row": 3383,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3396",
+   "source_row": 3396,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3427",
+   "source_row": 3427,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3528",
+   "source_row": 3528,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3573",
+   "source_row": 3573,
+   "n_tokens": 512
+  }
+ ]
+}

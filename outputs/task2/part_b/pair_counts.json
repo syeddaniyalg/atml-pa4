@@ -1,0 +1,39 @@
+{
+ "T": 256,
+ "dense": {
+  "pairs_per_head": 32896,
+  "scored_pairs_per_head": 32896,
+  "positions_per_query_max": 256,
+  "kv_cache_bytes_fp32": 262144
+ },
+ "window": {
+  "pairs_per_head": 14368,
+  "positions_per_query_max": 64,
+  "mask_bytes_bool": 65536,
+  "kv_buffer_bytes_fp32": 65536
+ },
+ "dilated": {
+  "pairs_per_head": [
+   14368,
+   14368,
+   8320,
+   8320
+  ],
+  "total_pairs": 45376,
+  "positions_per_query_max": 64,
+  "mask_bytes_bool": 262144,
+  "reachable_offsets_dilated": "0..252 step 4"
+ },
+ "linear": {
+  "pairs_per_head": 32896,
+  "state_floats_per_head": 1056,
+  "state_bytes_per_layer_fp32": 16896,
+  "note": "state replaces the KV cache; chunked training materialises per-chunk prefix states (T/chunk x d x d per head)"
+ },
+ "topk": {
+  "attended_pairs_per_head": 14368,
+  "scored_pairs_per_head": 32896,
+  "positions_per_query_max": 64,
+  "note": "all causal scores are computed before selection; cost stays quadratic"
+ }
+}

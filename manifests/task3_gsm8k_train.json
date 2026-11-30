@@ -1,0 +1,2006 @@
+{
+ "seed": 6304,
+ "note": "ID-only manifests derived from the course atml-pa4-datasets locked manifests",
+ "items": [
+  {
+   "id": "GSM8K-train-0000",
+   "row": 20
+  },
+  {
+   "id": "GSM8K-train-0001",
+   "row": 31
+  },
+  {
+   "id": "GSM8K-train-0002",
+   "row": 45
+  },
+  {
+   "id": "GSM8K-train-0003",
+   "row": 47
+  },
+  {
+   "id": "GSM8K-train-0004",
+   "row": 66
+  },
+  {
+   "id": "GSM8K-train-0005",
+   "row": 101
+  },
+  {
+   "id": "GSM8K-train-0006",
+   "row": 103
+  },
+  {
+   "id": "GSM8K-train-0007",
+   "row": 105
+  },
+  {
+   "id": "GSM8K-train-0008",
+   "row": 129
+  },
+  {
+   "id": "GSM8K-train-0009",
+   "row": 147
+  },
+  {
+   "id": "GSM8K-train-0010",
+   "row": 148
+  },
+  {
+   "id": "GSM8K-train-0011",
+   "row": 159
+  },
+  {
+   "id": "GSM8K-train-0012",
+   "row": 164
+  },
+  {
+   "id": "GSM8K-train-0013",
+   "row": 179
+  },
+  {
+   "id": "GSM8K-train-0014",
+   "row": 212
+  },
+  {
+   "id": "GSM8K-train-0015",
+   "row": 218
+  },
+  {
+   "id": "GSM8K-train-0016",
+   "row": 223
+  },
+  {
+   "id": "GSM8K-train-0017",
+   "row": 281
+  },
+  {
+   "id": "GSM8K-train-0018",
+   "row": 283
+  },
+  {
+   "id": "GSM8K-train-0019",
+   "row": 284
+  },
+  {
+   "id": "GSM8K-train-0020",
+   "row": 305
+  },
+  {
+   "id": "GSM8K-train-0021",
+   "row": 311
+  },
+  {
+   "id": "GSM8K-train-0022",
+   "row": 315
+  },
+  {
+   "id": "GSM8K-train-0023",
+   "row": 373
+  },
+  {
+   "id": "GSM8K-train-0024",
+   "row": 384
+  },
+  {
+   "id": "GSM8K-train-0025",
+   "row": 415
+  },
+  {
+   "id": "GSM8K-train-0026",
+   "row": 421
+  },
+  {
+   "id": "GSM8K-train-0027",
+   "row": 437
+  },
+  {
+   "id": "GSM8K-train-0028",
+   "row": 465
+  },
+  {
+   "id": "GSM8K-train-0029",
+   "row": 495
+  },
+  {
+   "id": "GSM8K-train-0030",
+   "row": 500
+  },
+  {
+   "id": "GSM8K-train-0031",
+   "row": 527
+  },
+  {
+   "id": "GSM8K-train-0032",
+   "row": 537
+  },
+  {
+   "id": "GSM8K-train-0033",
+   "row": 550
+  },
+  {
+   "id": "GSM8K-train-0034",
+   "row": 553
+  },
+  {
+   "id": "GSM8K-train-0035",
+   "row": 559
+  },
+  {
+   "id": "GSM8K-train-0036",
+   "row": 561
+  },
+  {
+   "id": "GSM8K-train-0037",
+   "row": 583
+  },
+  {
+   "id": "GSM8K-train-0038",
+   "row": 585
+  },
+  {
+   "id": "GSM8K-train-0039",
+   "row": 586
+  },
+  {
+   "id": "GSM8K-train-0040",
+   "row": 587
+  },
+  {
+   "id": "GSM8K-train-0041",
+   "row": 588
+  },
+  {
+   "id": "GSM8K-train-0042",
+   "row": 614
+  },
+  {
+   "id": "GSM8K-train-0043",
+   "row": 619
+  },
+  {
+   "id": "GSM8K-train-0044",
+   "row": 649
+  },
+  {
+   "id": "GSM8K-train-0045",
+   "row": 653
+  },
+  {
+   "id": "GSM8K-train-0046",
+   "row": 747
+  },
+  {
+   "id": "GSM8K-train-0047",
+   "row": 756
+  },
+  {
+   "id": "GSM8K-train-0048",
+   "row": 759
+  },
+  {
+   "id": "GSM8K-train-0049",
+   "row": 762
+  },
+  {
+   "id": "GSM8K-train-0050",
+   "row": 772
+  },
+  {
+   "id": "GSM8K-train-0051",
+   "row": 777
+  },
+  {
+   "id": "GSM8K-train-0052",
+   "row": 815
+  },
+  {
+   "id": "GSM8K-train-0053",
+   "row": 821
+  },
+  {
+   "id": "GSM8K-train-0054",
+   "row": 824
+  },
+  {
+   "id": "GSM8K-train-0055",
+   "row": 837
+  },
+  {
+   "id": "GSM8K-train-0056",
+   "row": 855
+  },
+  {
+   "id": "GSM8K-train-0057",
+   "row": 860
+  },
+  {
+   "id": "GSM8K-train-0058",
+   "row": 865
+  },
+  {
+   "id": "GSM8K-train-0059",
+   "row": 904
+  },
+  {
+   "id": "GSM8K-train-0060",
+   "row": 923
+  },
+  {
+   "id": "GSM8K-train-0061",
+   "row": 958
+  },
+  {
+   "id": "GSM8K-train-0062",
+   "row": 985
+  },
+  {
+   "id": "GSM8K-train-0063",
+   "row": 1026
+  },
+  {
+   "id": "GSM8K-train-0064",
+   "row": 1027
+  },
+  {
+   "id": "GSM8K-train-0065",
+   "row": 1028
+  },
+  {
+   "id": "GSM8K-train-0066",
+   "row": 1029
+  },
+  {
+   "id": "GSM8K-train-0067",
+   "row": 1034
+  },
+  {
+   "id": "GSM8K-train-0068",
+   "row": 1055
+  },
+  {
+   "id": "GSM8K-train-0069",
+   "row": 1059
+  },
+  {
+   "id": "GSM8K-train-0070",
+   "row": 1065
+  },
+  {
+   "id": "GSM8K-train-0071",
+   "row": 1068
+  },
+  {
+   "id": "GSM8K-train-0072",
+   "row": 1070
+  },
+  {
+   "id": "GSM8K-train-0073",
+   "row": 1082
+  },
+  {
+   "id": "GSM8K-train-0074",
+   "row": 1085
+  },
+  {
+   "id": "GSM8K-train-0075",
+   "row": 1089
+  },
+  {
+   "id": "GSM8K-train-0076",
+   "row": 1090
+  },
+  {
+   "id": "GSM8K-train-0077",
+   "row": 1093
+  },
+  {
+   "id": "GSM8K-train-0078",
+   "row": 1106
+  },
+  {
+   "id": "GSM8K-train-0079",
+   "row": 1110
+  },
+  {
+   "id": "GSM8K-train-0080",
+   "row": 1117
+  },
+  {
+   "id": "GSM8K-train-0081",
+   "row": 1130
+  },
+  {
+   "id": "GSM8K-train-0082",
+   "row": 1144
+  },
+  {
+   "id": "GSM8K-train-0083",
+   "row": 1175
+  },
+  {
+   "id": "GSM8K-train-0084",
+   "row": 1190
+  },
+  {
+   "id": "GSM8K-train-0085",
+   "row": 1193
+  },
+  {
+   "id": "GSM8K-train-0086",
+   "row": 1195
+  },
+  {
+   "id": "GSM8K-train-0087",
+   "row": 1200
+  },
+  {
+   "id": "GSM8K-train-0088",
+   "row": 1211
+  },
+  {
+   "id": "GSM8K-train-0089",
+   "row": 1214
+  },
+  {
+   "id": "GSM8K-train-0090",
+   "row": 1225
+  },
+  {
+   "id": "GSM8K-train-0091",
+   "row": 1247
+  },
+  {
+   "id": "GSM8K-train-0092",
+   "row": 1316
+  },
+  {
+   "id": "GSM8K-train-0093",
+   "row": 1350
+  },
+  {
+   "id": "GSM8K-train-0094",
+   "row": 1352
+  },
+  {
+   "id": "GSM8K-train-0095",
+   "row": 1369
+  },
+  {
+   "id": "GSM8K-train-0096",
+   "row": 1380
+  },
+  {
+   "id": "GSM8K-train-0097",
+   "row": 1388
+  },
+  {
+   "id": "GSM8K-train-0098",
+   "row": 1407
+  },
+  {
+   "id": "GSM8K-train-0099",
+   "row": 1410
+  },
+  {
+   "id": "GSM8K-train-0100",
+   "row": 1423
+  },
+  {
+   "id": "GSM8K-train-0101",
+   "row": 1440
+  },
+  {
+   "id": "GSM8K-train-0102",
+   "row": 1471
+  },
+  {
+   "id": "GSM8K-train-0103",
+   "row": 1486
+  },
+  {
+   "id": "GSM8K-train-0104",
+   "row": 1493
+  },
+  {
+   "id": "GSM8K-train-0105",
+   "row": 1505
+  },
+  {
+   "id": "GSM8K-train-0106",
+   "row": 1532
+  },
+  {
+   "id": "GSM8K-train-0107",
+   "row": 1538
+  },
+  {
+   "id": "GSM8K-train-0108",
+   "row": 1541
+  },
+  {
+   "id": "GSM8K-train-0109",
+   "row": 1561
+  },
+  {
+   "id": "GSM8K-train-0110",
+   "row": 1586
+  },
+  {
+   "id": "GSM8K-train-0111",
+   "row": 1602
+  },
+  {
+   "id": "GSM8K-train-0112",
+   "row": 1651
+  },
+  {
+   "id": "GSM8K-train-0113",
+   "row": 1653
+  },
+  {
+   "id": "GSM8K-train-0114",
+   "row": 1661
+  },
+  {
+   "id": "GSM8K-train-0115",
+   "row": 1702
+  },
+  {
+   "id": "GSM8K-train-0116",
+   "row": 1715
+  },
+  {
+   "id": "GSM8K-train-0117",
+   "row": 1720
+  },
+  {
+   "id": "GSM8K-train-0118",
+   "row": 1753
+  },
+  {
+   "id": "GSM8K-train-0119",
+   "row": 1784
+  },
+  {
+   "id": "GSM8K-train-0120",
+   "row": 1806
+  },
+  {
+   "id": "GSM8K-train-0121",
+   "row": 1829
+  },
+  {
+   "id": "GSM8K-train-0122",
+   "row": 1837
+  },
+  {
+   "id": "GSM8K-train-0123",
+   "row": 1842
+  },
+  {
+   "id": "GSM8K-train-0124",
+   "row": 1844
+  },
+  {
+   "id": "GSM8K-train-0125",
+   "row": 1845
+  },
+  {
+   "id": "GSM8K-train-0126",
+   "row": 1867
+  },
+  {
+   "id": "GSM8K-train-0127",
+   "row": 1871
+  },
+  {
+   "id": "GSM8K-train-0128",
+   "row": 1884
+  },
+  {
+   "id": "GSM8K-train-0129",
+   "row": 1906
+  },
+  {
+   "id": "GSM8K-train-0130",
+   "row": 1926
+  },
+  {
+   "id": "GSM8K-train-0131",
+   "row": 1939
+  },
+  {
+   "id": "GSM8K-train-0132",
+   "row": 1949
+  },
+  {
+   "id": "GSM8K-train-0133",
+   "row": 1997
+  },
+  {
+   "id": "GSM8K-train-0134",
+   "row": 2003
+  },
+  {
+   "id": "GSM8K-train-0135",
+   "row": 2013
+  },
+  {
+   "id": "GSM8K-train-0136",
+   "row": 2018
+  },
+  {
+   "id": "GSM8K-train-0137",
+   "row": 2065
+  },
+  {
+   "id": "GSM8K-train-0138",
+   "row": 2082
+  },
+  {
+   "id": "GSM8K-train-0139",
+   "row": 2087
+  },
+  {
+   "id": "GSM8K-train-0140",
+   "row": 2094
+  },
+  {
+   "id": "GSM8K-train-0141",
+   "row": 2112
+  },
+  {
+   "id": "GSM8K-train-0142",
+   "row": 2116
+  },
+  {
+   "id": "GSM8K-train-0143",
+   "row": 2118
+  },
+  {
+   "id": "GSM8K-train-0144",
+   "row": 2174
+  },
+  {
+   "id": "GSM8K-train-0145",
+   "row": 2178
+  },
+  {
+   "id": "GSM8K-train-0146",
+   "row": 2182
+  },
+  {
+   "id": "GSM8K-train-0147",
+   "row": 2215
+  },
+  {
+   "id": "GSM8K-train-0148",
+   "row": 2219
+  },
+  {
+   "id": "GSM8K-train-0149",
+   "row": 2240
+  },
+  {
+   "id": "GSM8K-train-0150",
+   "row": 2252
+  },
+  {
+   "id": "GSM8K-train-0151",
+   "row": 2261
+  },
+  {
+   "id": "GSM8K-train-0152",
+   "row": 2281
+  },
+  {
+   "id": "GSM8K-train-0153",
+   "row": 2286
+  },
+  {
+   "id": "GSM8K-train-0154",
+   "row": 2323
+  },
+  {
+   "id": "GSM8K-train-0155",
+   "row": 2385
+  },
+  {
+   "id": "GSM8K-train-0156",
+   "row": 2398
+  },
+  {
+   "id": "GSM8K-train-0157",
+   "row": 2423
+  },
+  {
+   "id": "GSM8K-train-0158",
+   "row": 2444
+  },
+  {
+   "id": "GSM8K-train-0159",
+   "row": 2447
+  },
+  {
+   "id": "GSM8K-train-0160",
+   "row": 2460
+  },
+  {
+   "id": "GSM8K-train-0161",
+   "row": 2461
+  },
+  {
+   "id": "GSM8K-train-0162",
+   "row": 2477
+  },
+  {
+   "id": "GSM8K-train-0163",
+   "row": 2484
+  },
+  {
+   "id": "GSM8K-train-0164",
+   "row": 2485
+  },
+  {
+   "id": "GSM8K-train-0165",
+   "row": 2486
+  },
+  {
+   "id": "GSM8K-train-0166",
+   "row": 2506
+  },
+  {
+   "id": "GSM8K-train-0167",
+   "row": 2509
+  },
+  {
+   "id": "GSM8K-train-0168",
+   "row": 2510
+  },
+  {
+   "id": "GSM8K-train-0169",
+   "row": 2511
+  },
+  {
+   "id": "GSM8K-train-0170",
+   "row": 2519
+  },
+  {
+   "id": "GSM8K-train-0171",
+   "row": 2524
+  },
+  {
+   "id": "GSM8K-train-0172",
+   "row": 2535
+  },
+  {
+   "id": "GSM8K-train-0173",
+   "row": 2555
+  },
+  {
+   "id": "GSM8K-train-0174",
+   "row": 2561
+  },
+  {
+   "id": "GSM8K-train-0175",
+   "row": 2563
+  },
+  {
+   "id": "GSM8K-train-0176",
+   "row": 2601
+  },
+  {
+   "id": "GSM8K-train-0177",
+   "row": 2642
+  },
+  {
+   "id": "GSM8K-train-0178",
+   "row": 2657
+  },
+  {
+   "id": "GSM8K-train-0179",
+   "row": 2661
+  },
+  {
+   "id": "GSM8K-train-0180",
+   "row": 2688
+  },
+  {
+   "id": "GSM8K-train-0181",
+   "row": 2689
+  },
+  {
+   "id": "GSM8K-train-0182",
+   "row": 2711
+  },
+  {
+   "id": "GSM8K-train-0183",
+   "row": 2740
+  },
+  {
+   "id": "GSM8K-train-0184",
+   "row": 2762
+  },
+  {
+   "id": "GSM8K-train-0185",
+   "row": 2765
+  },
+  {
+   "id": "GSM8K-train-0186",
+   "row": 2782
+  },
+  {
+   "id": "GSM8K-train-0187",
+   "row": 2801
+  },
+  {
+   "id": "GSM8K-train-0188",
+   "row": 2803
+  },
+  {
+   "id": "GSM8K-train-0189",
+   "row": 2836
+  },
+  {
+   "id": "GSM8K-train-0190",
+   "row": 2854
+  },
+  {
+   "id": "GSM8K-train-0191",
+   "row": 2856
+  },
+  {
+   "id": "GSM8K-train-0192",
+   "row": 2873
+  },
+  {
+   "id": "GSM8K-train-0193",
+   "row": 2877
+  },
+  {
+   "id": "GSM8K-train-0194",
+   "row": 2879
+  },
+  {
+   "id": "GSM8K-train-0195",
+   "row": 2880
+  },
+  {
+   "id": "GSM8K-train-0196",
+   "row": 2887
+  },
+  {
+   "id": "GSM8K-train-0197",
+   "row": 2893
+  },
+  {
+   "id": "GSM8K-train-0198",
+   "row": 2902
+  },
+  {
+   "id": "GSM8K-train-0199",
+   "row": 2939
+  },
+  {
+   "id": "GSM8K-train-0200",
+   "row": 2943
+  },
+  {
+   "id": "GSM8K-train-0201",
+   "row": 2947
+  },
+  {
+   "id": "GSM8K-train-0202",
+   "row": 2949
+  },
+  {
+   "id": "GSM8K-train-0203",
+   "row": 2968
+  },
+  {
+   "id": "GSM8K-train-0204",
+   "row": 2983
+  },
+  {
+   "id": "GSM8K-train-0205",
+   "row": 2984
+  },
+  {
+   "id": "GSM8K-train-0206",
+   "row": 2998
+  },
+  {
+   "id": "GSM8K-train-0207",
+   "row": 2999
+  },
+  {
+   "id": "GSM8K-train-0208",
+   "row": 3005
+  },
+  {
+   "id": "GSM8K-train-0209",
+   "row": 3022
+  },
+  {
+   "id": "GSM8K-train-0210",
+   "row": 3028
+  },
+  {
+   "id": "GSM8K-train-0211",
+   "row": 3034
+  },
+  {
+   "id": "GSM8K-train-0212",
+   "row": 3041
+  },
+  {
+   "id": "GSM8K-train-0213",
+   "row": 3060
+  },
+  {
+   "id": "GSM8K-train-0214",
+   "row": 3083
+  },
+  {
+   "id": "GSM8K-train-0215",
+   "row": 3107
+  },
+  {
+   "id": "GSM8K-train-0216",
+   "row": 3159
+  },
+  {
+   "id": "GSM8K-train-0217",
+   "row": 3162
+  },
+  {
+   "id": "GSM8K-train-0218",
+   "row": 3168
+  },
+  {
+   "id": "GSM8K-train-0219",
+   "row": 3187
+  },
+  {
+   "id": "GSM8K-train-0220",
+   "row": 3217
+  },
+  {
+   "id": "GSM8K-train-0221",
+   "row": 3233
+  },
+  {
+   "id": "GSM8K-train-0222",
+   "row": 3244
+  },
+  {
+   "id": "GSM8K-train-0223",
+   "row": 3245
+  },
+  {
+   "id": "GSM8K-train-0224",
+   "row": 3254
+  },
+  {
+   "id": "GSM8K-train-0225",
+   "row": 3257
+  },
+  {
+   "id": "GSM8K-train-0226",
+   "row": 3261
+  },
+  {
+   "id": "GSM8K-train-0227",
+   "row": 3283
+  },
+  {
+   "id": "GSM8K-train-0228",
+   "row": 3298
+  },
+  {
+   "id": "GSM8K-train-0229",
+   "row": 3320
+  },
+  {
+   "id": "GSM8K-train-0230",
+   "row": 3321
+  },
+  {
+   "id": "GSM8K-train-0231",
+   "row": 3371
+  },
+  {
+   "id": "GSM8K-train-0232",
+   "row": 3381
+  },
+  {
+   "id": "GSM8K-train-0233",
+   "row": 3432
+  },
+  {
+   "id": "GSM8K-train-0234",
+   "row": 3456
+  },
+  {
+   "id": "GSM8K-train-0235",
+   "row": 3504
+  },
+  {
+   "id": "GSM8K-train-0236",
+   "row": 3517
+  },
+  {
+   "id": "GSM8K-train-0237",
+   "row": 3523
+  },
+  {
+   "id": "GSM8K-train-0238",
+   "row": 3533
+  },
+  {
+   "id": "GSM8K-train-0239",
+   "row": 3553
+  },
+  {
+   "id": "GSM8K-train-0240",
+   "row": 3588
+  },
+  {
+   "id": "GSM8K-train-0241",
+   "row": 3606
+  },
+  {
+   "id": "GSM8K-train-0242",
+   "row": 3623
+  },
+  {
+   "id": "GSM8K-train-0243",
+   "row": 3625
+  },
+  {
+   "id": "GSM8K-train-0244",
+   "row": 3639
+  },
+  {
+   "id": "GSM8K-train-0245",
+   "row": 3649
+  },
+  {
+   "id": "GSM8K-train-0246",
+   "row": 3650
+  },
+  {
+   "id": "GSM8K-train-0247",
+   "row": 3674
+  },
+  {
+   "id": "GSM8K-train-0248",
+   "row": 3690
+  },
+  {
+   "id": "GSM8K-train-0249",
+   "row": 3698
+  },
+  {
+   "id": "GSM8K-train-0250",
+   "row": 3721
+  },
+  {
+   "id": "GSM8K-train-0251",
+   "row": 3723
+  },
+  {
+   "id": "GSM8K-train-0252",
+   "row": 3749
+  },
+  {
+   "id": "GSM8K-train-0253",
+   "row": 3756
+  },
+  {
+   "id": "GSM8K-train-0254",
+   "row": 3757
+  },
+  {
+   "id": "GSM8K-train-0255",
+   "row": 3768
+  },
+  {
+   "id": "GSM8K-train-0256",
+   "row": 3783
+  },
+  {
+   "id": "GSM8K-train-0257",
+   "row": 3794
+  },
+  {
+   "id": "GSM8K-train-0258",
+   "row": 3797
+  },
+  {
+   "id": "GSM8K-train-0259",
+   "row": 3802
+  },
+  {
+   "id": "GSM8K-train-0260",
+   "row": 3828
+  },
+  {
+   "id": "GSM8K-train-0261",
+   "row": 3842
+  },
+  {
+   "id": "GSM8K-train-0262",
+   "row": 3843
+  },
+  {
+   "id": "GSM8K-train-0263",
+   "row": 3854
+  },
+  {
+   "id": "GSM8K-train-0264",
+   "row": 3859
+  },
+  {
+   "id": "GSM8K-train-0265",
+   "row": 3871
+  },
+  {
+   "id": "GSM8K-train-0266",
+   "row": 3875
+  },
+  {
+   "id": "GSM8K-train-0267",
+   "row": 3901
+  },
+  {
+   "id": "GSM8K-train-0268",
+   "row": 3902
+  },
+  {
+   "id": "GSM8K-train-0269",
+   "row": 3906
+  },
+  {
+   "id": "GSM8K-train-0270",
+   "row": 3919
+  },
+  {
+   "id": "GSM8K-train-0271",
+   "row": 3929
+  },
+  {
+   "id": "GSM8K-train-0272",
+   "row": 3962
+  },
+  {
+   "id": "GSM8K-train-0273",
+   "row": 3981
+  },
+  {
+   "id": "GSM8K-train-0274",
+   "row": 4001
+  },
+  {
+   "id": "GSM8K-train-0275",
+   "row": 4019
+  },
+  {
+   "id": "GSM8K-train-0276",
+   "row": 4041
+  },
+  {
+   "id": "GSM8K-train-0277",
+   "row": 4047
+  },
+  {
+   "id": "GSM8K-train-0278",
+   "row": 4096
+  },
+  {
+   "id": "GSM8K-train-0279",
+   "row": 4103
+  },
+  {
+   "id": "GSM8K-train-0280",
+   "row": 4106
+  },
+  {
+   "id": "GSM8K-train-0281",
+   "row": 4122
+  },
+  {
+   "id": "GSM8K-train-0282",
+   "row": 4142
+  },
+  {
+   "id": "GSM8K-train-0283",
+   "row": 4174
+  },
+  {
+   "id": "GSM8K-train-0284",
+   "row": 4212
+  },
+  {
+   "id": "GSM8K-train-0285",
+   "row": 4230
+  },
+  {
+   "id": "GSM8K-train-0286",
+   "row": 4268
+  },
+  {
+   "id": "GSM8K-train-0287",
+   "row": 4271
+  },
+  {
+   "id": "GSM8K-train-0288",
+   "row": 4277
+  },
+  {
+   "id": "GSM8K-train-0289",
+   "row": 4298
+  },
+  {
+   "id": "GSM8K-train-0290",
+   "row": 4302
+  },
+  {
+   "id": "GSM8K-train-0291",
+   "row": 4331
+  },
+  {
+   "id": "GSM8K-train-0292",
+   "row": 4333
+  },
+  {
+   "id": "GSM8K-train-0293",
+   "row": 4376
+  },
+  {
+   "id": "GSM8K-train-0294",
+   "row": 4394
+  },
+  {
+   "id": "GSM8K-train-0295",
+   "row": 4409
+  },
+  {
+   "id": "GSM8K-train-0296",
+   "row": 4421
+  },
+  {
+   "id": "GSM8K-train-0297",
+   "row": 4429
+  },
+  {
+   "id": "GSM8K-train-0298",
+   "row": 4477
+  },
+  {
+   "id": "GSM8K-train-0299",
+   "row": 4498
+  },
+  {
+   "id": "GSM8K-train-0300",
+   "row": 4510
+  },
+  {
+   "id": "GSM8K-train-0301",
+   "row": 4527
+  },
+  {
+   "id": "GSM8K-train-0302",
+   "row": 4528
+  },
+  {
+   "id": "GSM8K-train-0303",
+   "row": 4535
+  },
+  {
+   "id": "GSM8K-train-0304",
+   "row": 4552
+  },
+  {
+   "id": "GSM8K-train-0305",
+   "row": 4557
+  },
+  {
+   "id": "GSM8K-train-0306",
+   "row": 4592
+  },
+  {
+   "id": "GSM8K-train-0307",
+   "row": 4593
+  },
+  {
+   "id": "GSM8K-train-0308",
+   "row": 4599
+  },
+  {
+   "id": "GSM8K-train-0309",
+   "row": 4612
+  },
+  {
+   "id": "GSM8K-train-0310",
+   "row": 4625
+  },
+  {
+   "id": "GSM8K-train-0311",
+   "row": 4634
+  },
+  {
+   "id": "GSM8K-train-0312",
+   "row": 4651
+  },
+  {
+   "id": "GSM8K-train-0313",
+   "row": 4677
+  },
+  {
+   "id": "GSM8K-train-0314",
+   "row": 4680
+  },
+  {
+   "id": "GSM8K-train-0315",
+   "row": 4700
+  },
+  {
+   "id": "GSM8K-train-0316",
+   "row": 4706
+  },
+  {
+   "id": "GSM8K-train-0317",
+   "row": 4713
+  },
+  {
+   "id": "GSM8K-train-0318",
+   "row": 4716
+  },
+  {
+   "id": "GSM8K-train-0319",
+   "row": 4747
+  },
+  {
+   "id": "GSM8K-train-0320",
+   "row": 4756
+  },
+  {
+   "id": "GSM8K-train-0321",
+   "row": 4781
+  },
+  {
+   "id": "GSM8K-train-0322",
+   "row": 4784
+  },
+  {
+   "id": "GSM8K-train-0323",
+   "row": 4805
+  },
+  {
+   "id": "GSM8K-train-0324",
+   "row": 4818
+  },
+  {
+   "id": "GSM8K-train-0325",
+   "row": 4829
+  },
+  {
+   "id": "GSM8K-train-0326",
+   "row": 4830
+  },
+  {
+   "id": "GSM8K-train-0327",
+   "row": 4836
+  },
+  {
+   "id": "GSM8K-train-0328",
+   "row": 4840
+  },
+  {
+   "id": "GSM8K-train-0329",
+   "row": 4847
+  },
+  {
+   "id": "GSM8K-train-0330",
+   "row": 4848
+  },
+  {
+   "id": "GSM8K-train-0331",
+   "row": 4851
+  },
+  {
+   "id": "GSM8K-train-0332",
+   "row": 4863
+  },
+  {
+   "id": "GSM8K-train-0333",
+   "row": 4893
+  },
+  {
+   "id": "GSM8K-train-0334",
+   "row": 4898
+  },
+  {
+   "id": "GSM8K-train-0335",
+   "row": 4910
+  },
+  {
+   "id": "GSM8K-train-0336",
+   "row": 4912
+  },
+  {
+   "id": "GSM8K-train-0337",
+   "row": 4918
+  },
+  {
+   "id": "GSM8K-train-0338",
+   "row": 4919
+  },
+  {
+   "id": "GSM8K-train-0339",
+   "row": 4921
+  },
+  {
+   "id": "GSM8K-train-0340",
+   "row": 4927
+  },
+  {
+   "id": "GSM8K-train-0341",
+   "row": 4939
+  },
+  {
+   "id": "GSM8K-train-0342",
+   "row": 4975
+  },
+  {
+   "id": "GSM8K-train-0343",
+   "row": 4982
+  },
+  {
+   "id": "GSM8K-train-0344",
+   "row": 5006
+  },
+  {
+   "id": "GSM8K-train-0345",
+   "row": 5035
+  },
+  {
+   "id": "GSM8K-train-0346",
+   "row": 5039
+  },
+  {
+   "id": "GSM8K-train-0347",
+   "row": 5051
+  },
+  {
+   "id": "GSM8K-train-0348",
+   "row": 5066
+  },
+  {
+   "id": "GSM8K-train-0349",
+   "row": 5075
+  },
+  {
+   "id": "GSM8K-train-0350",
+   "row": 5078
+  },
+  {
+   "id": "GSM8K-train-0351",
+   "row": 5091
+  },
+  {
+   "id": "GSM8K-train-0352",
+   "row": 5092
+  },
+  {
+   "id": "GSM8K-train-0353",
+   "row": 5097
+  },
+  {
+   "id": "GSM8K-train-0354",
+   "row": 5109
+  },
+  {
+   "id": "GSM8K-train-0355",
+   "row": 5124
+  },
+  {
+   "id": "GSM8K-train-0356",
+   "row": 5125
+  },
+  {
+   "id": "GSM8K-train-0357",
+   "row": 5149
+  },
+  {
+   "id": "GSM8K-train-0358",
+   "row": 5151
+  },
+  {
+   "id": "GSM8K-train-0359",
+   "row": 5152
+  },
+  {
+   "id": "GSM8K-train-0360",
+   "row": 5164
+  },
+  {
+   "id": "GSM8K-train-0361",
+   "row": 5174
+  },
+  {
+   "id": "GSM8K-train-0362",
+   "row": 5188
+  },
+  {
+   "id": "GSM8K-train-0363",
+   "row": 5194
+  },
+  {
+   "id": "GSM8K-train-0364",
+   "row": 5204
+  },
+  {
+   "id": "GSM8K-train-0365",
+   "row": 5230
+  },
+  {
+   "id": "GSM8K-train-0366",
+   "row": 5233
+  },
+  {
+   "id": "GSM8K-train-0367",
+   "row": 5251
+  },
+  {
+   "id": "GSM8K-train-0368",
+   "row": 5258
+  },
+  {
+   "id": "GSM8K-train-0369",
+   "row": 5283
+  },
+  {
+   "id": "GSM8K-train-0370",
+   "row": 5314
+  },
+  {
+   "id": "GSM8K-train-0371",
+   "row": 5328
+  },
+  {
+   "id": "GSM8K-train-0372",
+   "row": 5337
+  },
+  {
+   "id": "GSM8K-train-0373",
+   "row": 5340
+  },
+  {
+   "id": "GSM8K-train-0374",
+   "row": 5341
+  },
+  {
+   "id": "GSM8K-train-0375",
+   "row": 5346
+  },
+  {
+   "id": "GSM8K-train-0376",
+   "row": 5379
+  },
+  {
+   "id": "GSM8K-train-0377",
+   "row": 5408
+  },
+  {
+   "id": "GSM8K-train-0378",
+   "row": 5424
+  },
+  {
+   "id": "GSM8K-train-0379",
+   "row": 5428
+  },
+  {
+   "id": "GSM8K-train-0380",
+   "row": 5455
+  },
+  {
+   "id": "GSM8K-train-0381",
+   "row": 5473
+  },
+  {
+   "id": "GSM8K-train-0382",
+   "row": 5477
+  },
+  {
+   "id": "GSM8K-train-0383",
+   "row": 5516
+  },
+  {
+   "id": "GSM8K-train-0384",
+   "row": 5571
+  },
+  {
+   "id": "GSM8K-train-0385",
+   "row": 5582
+  },
+  {
+   "id": "GSM8K-train-0386",
+   "row": 5592
+  },
+  {
+   "id": "GSM8K-train-0387",
+   "row": 5608
+  },
+  {
+   "id": "GSM8K-train-0388",
+   "row": 5627
+  },
+  {
+   "id": "GSM8K-train-0389",
+   "row": 5656
+  },
+  {
+   "id": "GSM8K-train-0390",
+   "row": 5658
+  },
+  {
+   "id": "GSM8K-train-0391",
+   "row": 5667
+  },
+  {
+   "id": "GSM8K-train-0392",
+   "row": 5718
+  },
+  {
+   "id": "GSM8K-train-0393",
+   "row": 5727
+  },
+  {
+   "id": "GSM8K-train-0394",
+   "row": 5742
+  },
+  {
+   "id": "GSM8K-train-0395",
+   "row": 5749
+  },
+  {
+   "id": "GSM8K-train-0396",
+   "row": 5756
+  },
+  {
+   "id": "GSM8K-train-0397",
+   "row": 5771
+  },
+  {
+   "id": "GSM8K-train-0398",
+   "row": 5778
+  },
+  {
+   "id": "GSM8K-train-0399",
+   "row": 5821
+  },
+  {
+   "id": "GSM8K-train-0400",
+   "row": 5822
+  },
+  {
+   "id": "GSM8K-train-0401",
+   "row": 5824
+  },
+  {
+   "id": "GSM8K-train-0402",
+   "row": 5832
+  },
+  {
+   "id": "GSM8K-train-0403",
+   "row": 5857
+  },
+  {
+   "id": "GSM8K-train-0404",
+   "row": 5872
+  },
+  {
+   "id": "GSM8K-train-0405",
+   "row": 5875
+  },
+  {
+   "id": "GSM8K-train-0406",
+   "row": 5878
+  },
+  {
+   "id": "GSM8K-train-0407",
+   "row": 5880
+  },
+  {
+   "id": "GSM8K-train-0408",
+   "row": 5895
+  },
+  {
+   "id": "GSM8K-train-0409",
+   "row": 5918
+  },
+  {
+   "id": "GSM8K-train-0410",
+   "row": 5935
+  },
+  {
+   "id": "GSM8K-train-0411",
+   "row": 5991
+  },
+  {
+   "id": "GSM8K-train-0412",
+   "row": 6060
+  },
+  {
+   "id": "GSM8K-train-0413",
+   "row": 6072
+  },
+  {
+   "id": "GSM8K-train-0414",
+   "row": 6073
+  },
+  {
+   "id": "GSM8K-train-0415",
+   "row": 6108
+  },
+  {
+   "id": "GSM8K-train-0416",
+   "row": 6137
+  },
+  {
+   "id": "GSM8K-train-0417",
+   "row": 6144
+  },
+  {
+   "id": "GSM8K-train-0418",
+   "row": 6145
+  },
+  {
+   "id": "GSM8K-train-0419",
+   "row": 6149
+  },
+  {
+   "id": "GSM8K-train-0420",
+   "row": 6153
+  },
+  {
+   "id": "GSM8K-train-0421",
+   "row": 6223
+  },
+  {
+   "id": "GSM8K-train-0422",
+   "row": 6226
+  },
+  {
+   "id": "GSM8K-train-0423",
+   "row": 6240
+  },
+  {
+   "id": "GSM8K-train-0424",
+   "row": 6246
+  },
+  {
+   "id": "GSM8K-train-0425",
+   "row": 6265
+  },
+  {
+   "id": "GSM8K-train-0426",
+   "row": 6272
+  },
+  {
+   "id": "GSM8K-train-0427",
+   "row": 6316
+  },
+  {
+   "id": "GSM8K-train-0428",
+   "row": 6332
+  },
+  {
+   "id": "GSM8K-train-0429",
+   "row": 6347
+  },
+  {
+   "id": "GSM8K-train-0430",
+   "row": 6358
+  },
+  {
+   "id": "GSM8K-train-0431",
+   "row": 6377
+  },
+  {
+   "id": "GSM8K-train-0432",
+   "row": 6415
+  },
+  {
+   "id": "GSM8K-train-0433",
+   "row": 6418
+  },
+  {
+   "id": "GSM8K-train-0434",
+   "row": 6446
+  },
+  {
+   "id": "GSM8K-train-0435",
+   "row": 6467
+  },
+  {
+   "id": "GSM8K-train-0436",
+   "row": 6489
+  },
+  {
+   "id": "GSM8K-train-0437",
+   "row": 6554
+  },
+  {
+   "id": "GSM8K-train-0438",
+   "row": 6558
+  },
+  {
+   "id": "GSM8K-train-0439",
+   "row": 6579
+  },
+  {
+   "id": "GSM8K-train-0440",
+   "row": 6613
+  },
+  {
+   "id": "GSM8K-train-0441",
+   "row": 6636
+  },
+  {
+   "id": "GSM8K-train-0442",
+   "row": 6638
+  },
+  {
+   "id": "GSM8K-train-0443",
+   "row": 6645
+  },
+  {
+   "id": "GSM8K-train-0444",
+   "row": 6671
+  },
+  {
+   "id": "GSM8K-train-0445",
+   "row": 6674
+  },
+  {
+   "id": "GSM8K-train-0446",
+   "row": 6697
+  },
+  {
+   "id": "GSM8K-train-0447",
+   "row": 6729
+  },
+  {
+   "id": "GSM8K-train-0448",
+   "row": 6753
+  },
+  {
+   "id": "GSM8K-train-0449",
+   "row": 6781
+  },
+  {
+   "id": "GSM8K-train-0450",
+   "row": 6797
+  },
+  {
+   "id": "GSM8K-train-0451",
+   "row": 6817
+  },
+  {
+   "id": "GSM8K-train-0452",
+   "row": 6828
+  },
+  {
+   "id": "GSM8K-train-0453",
+   "row": 6841
+  },
+  {
+   "id": "GSM8K-train-0454",
+   "row": 6854
+  },
+  {
+   "id": "GSM8K-train-0455",
+   "row": 6858
+  },
+  {
+   "id": "GSM8K-train-0456",
+   "row": 6910
+  },
+  {
+   "id": "GSM8K-train-0457",
+   "row": 6911
+  },
+  {
+   "id": "GSM8K-train-0458",
+   "row": 6915
+  },
+  {
+   "id": "GSM8K-train-0459",
+   "row": 6917
+  },
+  {
+   "id": "GSM8K-train-0460",
+   "row": 6926
+  },
+  {
+   "id": "GSM8K-train-0461",
+   "row": 6927
+  },
+  {
+   "id": "GSM8K-train-0462",
+   "row": 6942
+  },
+  {
+   "id": "GSM8K-train-0463",
+   "row": 6951
+  },
+  {
+   "id": "GSM8K-train-0464",
+   "row": 6961
+  },
+  {
+   "id": "GSM8K-train-0465",
+   "row": 6990
+  },
+  {
+   "id": "GSM8K-train-0466",
+   "row": 7007
+  },
+  {
+   "id": "GSM8K-train-0467",
+   "row": 7030
+  },
+  {
+   "id": "GSM8K-train-0468",
+   "row": 7038
+  },
+  {
+   "id": "GSM8K-train-0469",
+   "row": 7056
+  },
+  {
+   "id": "GSM8K-train-0470",
+   "row": 7076
+  },
+  {
+   "id": "GSM8K-train-0471",
+   "row": 7089
+  },
+  {
+   "id": "GSM8K-train-0472",
+   "row": 7098
+  },
+  {
+   "id": "GSM8K-train-0473",
+   "row": 7103
+  },
+  {
+   "id": "GSM8K-train-0474",
+   "row": 7105
+  },
+  {
+   "id": "GSM8K-train-0475",
+   "row": 7108
+  },
+  {
+   "id": "GSM8K-train-0476",
+   "row": 7122
+  },
+  {
+   "id": "GSM8K-train-0477",
+   "row": 7123
+  },
+  {
+   "id": "GSM8K-train-0478",
+   "row": 7139
+  },
+  {
+   "id": "GSM8K-train-0479",
+   "row": 7148
+  },
+  {
+   "id": "GSM8K-train-0480",
+   "row": 7180
+  },
+  {
+   "id": "GSM8K-train-0481",
+   "row": 7185
+  },
+  {
+   "id": "GSM8K-train-0482",
+   "row": 7212
+  },
+  {
+   "id": "GSM8K-train-0483",
+   "row": 7239
+  },
+  {
+   "id": "GSM8K-train-0484",
+   "row": 7254
+  },
+  {
+   "id": "GSM8K-train-0485",
+   "row": 7264
+  },
+  {
+   "id": "GSM8K-train-0486",
+   "row": 7268
+  },
+  {
+   "id": "GSM8K-train-0487",
+   "row": 7273
+  },
+  {
+   "id": "GSM8K-train-0488",
+   "row": 7283
+  },
+  {
+   "id": "GSM8K-train-0489",
+   "row": 7290
+  },
+  {
+   "id": "GSM8K-train-0490",
+   "row": 7299
+  },
+  {
+   "id": "GSM8K-train-0491",
+   "row": 7324
+  },
+  {
+   "id": "GSM8K-train-0492",
+   "row": 7346
+  },
+  {
+   "id": "GSM8K-train-0493",
+   "row": 7381
+  },
+  {
+   "id": "GSM8K-train-0494",
+   "row": 7384
+  },
+  {
+   "id": "GSM8K-train-0495",
+   "row": 7406
+  },
+  {
+   "id": "GSM8K-train-0496",
+   "row": 7427
+  },
+  {
+   "id": "GSM8K-train-0497",
+   "row": 7431
+  },
+  {
+   "id": "GSM8K-train-0498",
+   "row": 7454
+  },
+  {
+   "id": "GSM8K-train-0499",
+   "row": 7455
+  }
+ ]
+}

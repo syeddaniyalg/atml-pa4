@@ -1,0 +1,23 @@
+{
+ "cond": "p1_s75",
+ "kind": "magnitude",
+ "s": 0.75,
+ "compression_seconds": 1.0056250095367432,
+ "sparsity": 0.75,
+ "total_bytes": 1285909504,
+ "eligible_bytes": 818872320,
+ "nominal_bits": 5.0,
+ "calib_error": 0.21771496959271966,
+ "calib_block_error": 0.10653495097358245,
+ "dev_nll": 14.228768042170255,
+ "calib_nll": 14.096699011715543,
+ "ppl_wikitext": 1589515.66226986,
+ "ppl_c4": 1218098.0171322157,
+ "nll_wikitext": 14.278939912867248,
+ "nll_c4": 14.012801197850107,
+ "n_wikitext": 50000,
+ "n_c4": 50000,
+ "hs_n": 512,
+ "hs_acc": 0.28125,
+ "hs_acc_norm": 0.27734375
+}

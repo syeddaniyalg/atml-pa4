@@ -1,0 +1,23 @@
+{
+ "cond": "p2_s25",
+ "kind": "wanda",
+ "s": 0.25,
+ "compression_seconds": 26.12948989868164,
+ "sparsity": 0.25,
+ "total_bytes": 2596105216,
+ "eligible_bytes": 2129068032,
+ "nominal_bits": 13.0,
+ "calib_error": 0.0031028928596511574,
+ "calib_block_error": 0.00030966188426516183,
+ "dev_nll": 2.547401286221983,
+ "calib_nll": 2.638371781778337,
+ "ppl_wikitext": 16.540224105974414,
+ "ppl_c4": 15.38442991634155,
+ "nll_wikitext": 2.8057952388371525,
+ "nll_c4": 2.7333559535760332,
+ "n_wikitext": 50000,
+ "n_c4": 50000,
+ "hs_n": 512,
+ "hs_acc": 0.46484375,
+ "hs_acc_norm": 0.595703125
+}

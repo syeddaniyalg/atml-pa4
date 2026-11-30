@@ -1,0 +1,49 @@
+{
+ "rows": [
+  {
+   "id": "KV-2048-start-0-00",
+   "ctx_tokens": 2633,
+   "direct_vs_split_max_abs": 0.171875,
+   "direct_vs_split_last_max_abs": 0.0537109375,
+   "full_retention_edit_max_abs": 0.0,
+   "generation_equal_split_vs_edit": true,
+   "generation_equal_hf_generate": true,
+   "all_finite": true,
+   "generated": "26836<|im_end|>"
+  },
+  {
+   "id": "KV-2048-start-0-01",
+   "ctx_tokens": 2641,
+   "direct_vs_split_max_abs": 0.1171875,
+   "direct_vs_split_last_max_abs": 0.03564453125,
+   "full_retention_edit_max_abs": 0.0,
+   "generation_equal_split_vs_edit": true,
+   "generation_equal_hf_generate": true,
+   "all_finite": true,
+   "generated": "19180<|im_end|>"
+  },
+  {
+   "id": "KV-2048-start-0-02",
+   "ctx_tokens": 2641,
+   "direct_vs_split_max_abs": 0.087890625,
+   "direct_vs_split_last_max_abs": 0.052734375,
+   "full_retention_edit_max_abs": 0.0,
+   "generation_equal_split_vs_edit": true,
+   "generation_equal_hf_generate": true,
+   "all_finite": true,
+   "generated": "24040<|im_end|>"
+  },
+  {
+   "id": "KV-2048-start-0-03",
+   "ctx_tokens": 2644,
+   "direct_vs_split_max_abs": 0.1171875,
+   "direct_vs_split_last_max_abs": 0.0341796875,
+   "full_retention_edit_max_abs": 0.0,
+   "generation_equal_split_vs_edit": true,
+   "generation_equal_hf_generate": true,
+   "all_finite": true,
+   "generated": "10533<|im_end|>"
+  }
+ ],
+ "note": "direct = single forward over context+suffix; split = context prefill then suffix with explicit position_ids/cache_position; edit = 100% retention through the gather path"
+}

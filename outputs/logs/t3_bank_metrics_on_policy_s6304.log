@@ -1,0 +1,4 @@
+$ /usr/bin/python3 -m atml.task3 bank-metrics --name on_policy_s6304
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796026826.856629     718 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+bank metrics on_policy_s6304:   0%|                                                                                                                         | 0/120 [00:00<?, ?it/s]bank metrics on_policy_s6304:  62%|███████████████████████████████████████████████████▊                                | 74/120 [00:20<00:12,  3.69it/s, prompt=SHORT-familiar-0013]bank metrics on_policy_s6304: 100%|████████████████████████████████████████████████████████████████████████████████████| 120/120 [00:31<00:00,  3.86it/s, prompt=SHORT-shifted-0029]

@@ -1,0 +1,11 @@
+\begin{tabular}{lllllllllllll}
+\toprule
+mechanism & pairs\_per\_head & scored\_pairs\_per\_head & positions\_per\_query\_max & kv\_cache\_bytes\_fp32 & mask\_bytes\_bool & kv\_buffer\_bytes\_fp32 & total\_pairs & reachable\_offsets\_dilated & state\_floats\_per\_head & state\_bytes\_per\_layer\_fp32 & note & attended\_pairs\_per\_head \\
+\midrule
+dense & 32896 & 32896 & 256 & 262144 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+window & 14368 & NaN & 64 & NaN & 65536 & 65536 & NaN & NaN & NaN & NaN & NaN & NaN \\
+dilated & [14368, 14368, 8320, 8320] & NaN & 64 & NaN & 262144 & NaN & 45376 & 0..252 step 4 & NaN & NaN & NaN & NaN \\
+linear & 32896 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & 1056 & 16896 & state replaces the KV cache; chunked training materialises per-chunk prefix states (T/chunk x d x d per head) & NaN \\
+topk & NaN & 32896 & 64 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & all causal scores are computed before selection; cost stays quadratic & 14368 \\
+\bottomrule
+\end{tabular}

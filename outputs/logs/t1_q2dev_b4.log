@@ -1,0 +1,5 @@
+$ /usr/bin/python3 -m atml.task1 q2dev --bits 4
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796000983.315874     658 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+quantize:   0%|                                                                                                                                             | 0/196 [00:00<?, ?it/s]quantize: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 196/196 [00:00<00:00, 472.78it/s]
+dev nll q2 b4:   0%|                                                                                                                                          | 0/4 [00:00<?, ?it/s]dev nll q2 b4: 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:03<00:00,  1.18it/s, nll=2.573]

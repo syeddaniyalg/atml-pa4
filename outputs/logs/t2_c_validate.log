@@ -1,0 +1,9 @@
+$ /usr/bin/python3 -m atml.task2 c-validate
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796008306.160546   43567 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796008308.762162   43567 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+C1 cache validation:   0%|                                                                                                                                    | 0/4 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+The attention mask is not set and cannot be inferred from input because pad token is same as eos token. As a consequence, you may observe unexpected behavior. Please pass your input's `attention_mask` to obtain reliable results.
+C1 cache validation: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:11<00:00,  2.77s/it]

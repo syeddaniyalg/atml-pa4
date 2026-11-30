@@ -1,0 +1,4 @@
+$ /usr/bin/python3 -m atml.task3 bank-metrics --name target
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796026726.406614     634 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+bank metrics target:   0%|                                                                                                                                  | 0/120 [00:00<?, ?it/s]bank metrics target:  62%|██████████████████████████████████████████████████████████▏                                  | 75/120 [00:20<00:12,  3.71it/s, prompt=SHORT-familiar-0014]bank metrics target: 100%|█████████████████████████████████████████████████████████████████████████████████████████████| 120/120 [00:30<00:00,  3.89it/s, prompt=SHORT-shifted-0029]

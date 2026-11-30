@@ -1,0 +1,22 @@
+| draft | gamma | kind | tokens_per_s | total_ms | n |
+|---|---|---|---|---|---|
+| off_policy_s6304 | 2 | spec | 24.52 | 2620 | 24 |
+| off_policy_s6304 | 2 | target | 25.82 | 2479 | 24 |
+| off_policy_s6304 | 4 | spec | 23.08 | 2798 | 24 |
+| off_policy_s6304 | 4 | target | 25.92 | 2470 | 24 |
+| off_policy_s6305 | 2 | spec | 23.43 | 2741 | 24 |
+| off_policy_s6305 | 2 | target | 24.86 | 2575 | 24 |
+| off_policy_s6305 | 4 | spec | 22.19 | 2929 | 24 |
+| off_policy_s6305 | 4 | target | 24.94 | 2566 | 24 |
+| on_policy_s6304 | 2 | spec | 24.6 | 2611 | 24 |
+| on_policy_s6304 | 2 | target | 25.87 | 2475 | 24 |
+| on_policy_s6304 | 4 | spec | 21.7 | 2976 | 24 |
+| on_policy_s6304 | 4 | target | 25.19 | 2543 | 24 |
+| on_policy_s6305 | 2 | spec | 25.41 | 2528 | 24 |
+| on_policy_s6305 | 2 | target | 26.16 | 2447 | 24 |
+| on_policy_s6305 | 4 | spec | 23.06 | 2829 | 24 |
+| on_policy_s6305 | 4 | target | 26.1 | 2452 | 24 |
+| original | 2 | spec | 23.68 | 2723 | 24 |
+| original | 2 | target | 24.97 | 2563 | 24 |
+| original | 4 | spec | 22.05 | 2941 | 24 |
+| original | 4 | target | 24.47 | 2617 | 24 |

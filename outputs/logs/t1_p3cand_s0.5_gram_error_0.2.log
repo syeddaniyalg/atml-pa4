@@ -1,0 +1,6 @@
+$ /usr/bin/python3 -m atml.task1 p3cand --sparsity 0.5 --measure gram_error --lam 0.2
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796009802.130044    1042 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+wanda prune (sequential):   0%|                                                                                                                              | 0/28 [00:00<?, ?it/s]wanda prune (sequential):  75%|████████████████████████████████████████████████████████████████████████████████▎                          | 21/28 [00:20<00:06,  1.05it/s, layer=20]wanda prune (sequential): 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████| 28/28 [00:27<00:00,  1.03it/s, layer=27]
+dev nll p3_s50_gram_error_l0.2:   0%|                                                                                                                         | 0/4 [00:00<?, ?it/s]dev nll p3_s50_gram_error_l0.2: 100%|██████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:03<00:00,  1.01it/s, nll=4.098]
+03:37:24 | p3_s50_gram_error_l0.2: dev nll 4.0977

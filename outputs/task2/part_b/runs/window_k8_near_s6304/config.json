@@ -1,0 +1,170 @@
+{
+ "run": {
+  "name": "window_k8_near",
+  "attn": "window",
+  "k": 8,
+  "regime": "near"
+ },
+ "seed": 6304,
+ "params": 436800,
+ "env": {
+  "python": "3.13.16",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "cudnn": 92800,
+  "transformers": "4.57.1",
+  "huggingface_hub": "0.36.2",
+  "datasets": "4.8.5",
+  "numpy": "2.4.6",
+  "gpus": [
+   {
+    "name": "Tesla T4",
+    "capability": "7.5",
+    "memory": 15637086208
+   }
+  ],
+  "visible_devices": "0",
+  "driver": "580.82.07",
+  "sdpa_flags": {
+   "flash": true,
+   "mem_efficient": true,
+   "math": true
+  }
+ },
+ "train_cfg": {
+  "seq_len": 256,
+  "vocab": 256,
+  "d_model": 128,
+  "heads": 4,
+  "layers": 2,
+  "mlp_mult": 4,
+  "window": 64,
+  "dilation": 4,
+  "topk": 64,
+  "linear_chunk": 64,
+  "lr": 0.0008,
+  "weight_decay": 0.01,
+  "batch": 32,
+  "updates": 4500,
+  "warmup": 200,
+  "final_lr_frac": 0.15,
+  "clip": 1.0,
+  "eval_steps": [
+   500,
+   1000,
+   1500,
+   2000,
+   3000,
+   4500
+  ],
+  "log_every": 10,
+  "save_every": 250,
+  "seeds": [
+   6304,
+   6305,
+   6306
+  ],
+  "test_n": 1024,
+  "dev_n": 256,
+  "eval_batch": 256,
+  "sweep_lengths": [
+   256,
+   1024,
+   4096,
+   8192
+  ],
+  "sweep_batch": 4,
+  "sweep_warmup": 3,
+  "sweep_reps": 10,
+  "runs": [
+   {
+    "name": "dense_k4_mixed",
+    "attn": "dense",
+    "k": 4,
+    "regime": "mixed"
+   },
+   {
+    "name": "dense_k8_mixed",
+    "attn": "dense",
+    "k": 8,
+    "regime": "mixed"
+   },
+   {
+    "name": "dense_k16_mixed",
+    "attn": "dense",
+    "k": 16,
+    "regime": "mixed"
+   },
+   {
+    "name": "dense_k16_near",
+    "attn": "dense",
+    "k": 16,
+    "regime": "near"
+   },
+   {
+    "name": "window_k4_near",
+    "attn": "window",
+    "k": 4,
+    "regime": "near"
+   },
+   {
+    "name": "window_k8_near",
+    "attn": "window",
+    "k": 8,
+    "regime": "near"
+   },
+   {
+    "name": "window_k16_near",
+    "attn": "window",
+    "k": 16,
+    "regime": "near"
+   },
+   {
+    "name": "window_k16_mixed",
+    "attn": "window",
+    "k": 16,
+    "regime": "mixed"
+   },
+   {
+    "name": "linear_k4_mixed",
+    "attn": "linear",
+    "k": 4,
+    "regime": "mixed"
+   },
+   {
+    "name": "linear_k8_mixed",
+    "attn": "linear",
+    "k": 8,
+    "regime": "mixed"
+   },
+   {
+    "name": "linear_k16_mixed",
+    "attn": "linear",
+    "k": 16,
+    "regime": "mixed"
+   },
+   {
+    "name": "dilated_k4_mixed",
+    "attn": "dilated",
+    "k": 4,
+    "regime": "mixed"
+   },
+   {
+    "name": "dilated_k16_mixed",
+    "attn": "dilated",
+    "k": 16,
+    "regime": "mixed"
+   },
+   {
+    "name": "topk_k16_mixed",
+    "attn": "topk",
+    "k": 16,
+    "regime": "mixed"
+   }
+  ],
+  "intervention": "topk_k16_mixed",
+  "intervention_baseline": "dense_k16_mixed",
+  "intervention_prediction": "Content-selected top-64 attention keeps the attended-position count of the W=64 window but selects positions by query-key score; predicted far-regime accuracy at K=16 well above the window model and close to dense, with higher runtime than dense because all scores are computed before selection."
+ }
+}

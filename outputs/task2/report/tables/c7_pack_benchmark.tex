@@ -1,0 +1,10 @@
+\begin{tabular}{rrlllllllllll}
+\toprule
+batch & L & encode\_chk\_ms & decode\_chk\_ms & encode\_tok\_ms & decode\_tok\_ms & serialized\_MB & formula\_MB & fp16\_MB & step\_fp16\_ms & step\_unpack\_ms & peak\_fp16\_MB & peak\_unpack\_MB \\
+\midrule
+1 & 2048 & 34 & 21.97 & 34.98 & 20.62 & 16.52 & 16.52 & 58.72 & 32.87 & 55.96 & 3277 & 3451 \\
+1 & 4096 & 43.32 & 26.62 & 42.79 & 28.61 & 33.03 & 33.03 & 117.4 & 39.73 & 71.57 & 3367 & 3717 \\
+8 & 2048 & 176.6 & 105.9 & 173.4 & 100.6 & 132.1 & 132.1 & 469.8 & 36.42 & 148.1 & 4177 & 5578 \\
+8 & 4096 & 351.7 & 208.8 & 346.4 & 198.1 & 264.2 & 264.2 & 939.5 & 54.39 & 276.8 & 5257 & 8059 \\
+\bottomrule
+\end{tabular}

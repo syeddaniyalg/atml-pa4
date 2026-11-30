@@ -1,0 +1,6 @@
+$ /usr/bin/python3 -m atml.task1 p3cand --sparsity 0.5 --measure owl_outlier --lam 0.16
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796009911.548927    1122 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+wanda prune (sequential):   0%|                                                                                                                              | 0/28 [00:00<?, ?it/s]wanda prune (sequential):  75%|████████████████████████████████████████████████████████████████████████████████▎                          | 21/28 [00:20<00:06,  1.04it/s, layer=20]wanda prune (sequential): 100%|███████████████████████████████████████████████████████████████████████████████████████████████████████████| 28/28 [00:27<00:00,  1.02it/s, layer=27]
+dev nll p3_s50_owl_outlier_l0.16:   0%|                                                                                                                       | 0/4 [00:00<?, ?it/s]dev nll p3_s50_owl_outlier_l0.16: 100%|████████████████████████████████████████████████████████████████████████████████████████████████████| 4/4 [00:04<00:00,  1.01s/it, nll=2.834]
+03:39:14 | p3_s50_owl_outlier_l0.16: dev nll 2.8339

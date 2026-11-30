@@ -1,0 +1,24 @@
+\begin{tabular}{llrlllllrll}
+\toprule
+run & attn & trained\_k & trained\_regime & eval & test\_set & acc\_mean & acc\_std & n\_seeds & chance\_label & chance\_in\_example \\
+\midrule
+dense\_k16\_mixed & dense & 16 & mixed & test\_time\_window & k16\_far & 0.0155 & 0.0008074 & 3 & 0.01562 & 0.0625 \\
+dense\_k16\_mixed & dense & 16 & mixed & test\_time\_window & k16\_mixed & 0.2244 & 0.0007425 & 3 & 0.01562 & 0.0625 \\
+dense\_k16\_mixed & dense & 16 & mixed & test\_time\_window & k16\_near & 0.9999 & 0 & 3 & 0.01562 & 0.0625 \\
+dense\_k16\_mixed & dense & 16 & mixed & trained & k16\_far & 1 & 0 & 3 & 0.01562 & 0.0625 \\
+dense\_k16\_mixed & dense & 16 & mixed & trained & k16\_mixed & 1 & 3.524e-05 & 3 & 0.01562 & 0.0625 \\
+dense\_k16\_mixed & dense & 16 & mixed & trained & k16\_near & 0.9999 & 3.524e-05 & 3 & 0.01562 & 0.0625 \\
+dense\_k16\_near & dense & 16 & near & test\_time\_window & k16\_far & 0.01506 & 0.0004896 & 3 & 0.01562 & 0.0625 \\
+dense\_k16\_near & dense & 16 & near & test\_time\_window & k16\_mixed & 0.2243 & 0.0009343 & 3 & 0.01562 & 0.0625 \\
+dense\_k16\_near & dense & 16 & near & test\_time\_window & k16\_near & 1 & 0 & 3 & 0.01562 & 0.0625 \\
+dense\_k16\_near & dense & 16 & near & trained & k16\_far & 0.9975 & 0.002857 & 3 & 0.01562 & 0.0625 \\
+dense\_k16\_near & dense & 16 & near & trained & k16\_mixed & 0.9989 & 0.001326 & 3 & 0.01562 & 0.0625 \\
+dense\_k16\_near & dense & 16 & near & trained & k16\_near & 1 & 0 & 3 & 0.01562 & 0.0625 \\
+window\_k16\_mixed & window & 16 & mixed & trained & k16\_far & 0.01339 & 0.0006723 & 3 & 0.01562 & 0.0625 \\
+window\_k16\_mixed & window & 16 & mixed & trained & k16\_mixed & 0.04132 & 0.00185 & 3 & 0.01562 & 0.0625 \\
+window\_k16\_mixed & window & 16 & mixed & trained & k16\_near & 0.07096 & 0.002625 & 3 & 0.01562 & 0.0625 \\
+window\_k16\_near & window & 16 & near & trained & k16\_far & 0.0152 & 0.0001221 & 3 & 0.01562 & 0.0625 \\
+window\_k16\_near & window & 16 & near & trained & k16\_mixed & 0.2241 & 0.0004608 & 3 & 0.01562 & 0.0625 \\
+window\_k16\_near & window & 16 & near & trained & k16\_near & 1 & 0 & 3 & 0.01562 & 0.0625 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,20 @@
+| run | attn | trained_k | trained_regime | eval | test_set | acc_mean | acc_std | n_seeds | chance_label | chance_in_example |
+|---|---|---|---|---|---|---|---|---|---|---|
+| dense_k16_mixed | dense | 16 | mixed | test_time_window | k16_far | 0.0155 | 0.0008074 | 3 | 0.01562 | 0.0625 |
+| dense_k16_mixed | dense | 16 | mixed | test_time_window | k16_mixed | 0.2244 | 0.0007425 | 3 | 0.01562 | 0.0625 |
+| dense_k16_mixed | dense | 16 | mixed | test_time_window | k16_near | 0.9999 | 0 | 3 | 0.01562 | 0.0625 |
+| dense_k16_mixed | dense | 16 | mixed | trained | k16_far | 1 | 0 | 3 | 0.01562 | 0.0625 |
+| dense_k16_mixed | dense | 16 | mixed | trained | k16_mixed | 1 | 3.524e-05 | 3 | 0.01562 | 0.0625 |
+| dense_k16_mixed | dense | 16 | mixed | trained | k16_near | 0.9999 | 3.524e-05 | 3 | 0.01562 | 0.0625 |
+| dense_k16_near | dense | 16 | near | test_time_window | k16_far | 0.01506 | 0.0004896 | 3 | 0.01562 | 0.0625 |
+| dense_k16_near | dense | 16 | near | test_time_window | k16_mixed | 0.2243 | 0.0009343 | 3 | 0.01562 | 0.0625 |
+| dense_k16_near | dense | 16 | near | test_time_window | k16_near | 1 | 0 | 3 | 0.01562 | 0.0625 |
+| dense_k16_near | dense | 16 | near | trained | k16_far | 0.9975 | 0.002857 | 3 | 0.01562 | 0.0625 |
+| dense_k16_near | dense | 16 | near | trained | k16_mixed | 0.9989 | 0.001326 | 3 | 0.01562 | 0.0625 |
+| dense_k16_near | dense | 16 | near | trained | k16_near | 1 | 0 | 3 | 0.01562 | 0.0625 |
+| window_k16_mixed | window | 16 | mixed | trained | k16_far | 0.01339 | 0.0006723 | 3 | 0.01562 | 0.0625 |
+| window_k16_mixed | window | 16 | mixed | trained | k16_mixed | 0.04132 | 0.00185 | 3 | 0.01562 | 0.0625 |
+| window_k16_mixed | window | 16 | mixed | trained | k16_near | 0.07096 | 0.002625 | 3 | 0.01562 | 0.0625 |
+| window_k16_near | window | 16 | near | trained | k16_far | 0.0152 | 0.0001221 | 3 | 0.01562 | 0.0625 |
+| window_k16_near | window | 16 | near | trained | k16_mixed | 0.2241 | 0.0004608 | 3 | 0.01562 | 0.0625 |
+| window_k16_near | window | 16 | near | trained | k16_near | 1 | 0 | 3 | 0.01562 | 0.0625 |

@@ -1,0 +1,14 @@
+[
+ {
+  "prompt": " = Robert Boulter = \n",
+  "continuation": ""
+ },
+ {
+  "prompt": " Robert Boulter is an English film , television and theatre actor . He had a guest @-@ starring role on the television series The Bill in 2000 . This was followed by a starring role in the play Herons written by Simon Stephens , which was performed in 2001 at the",
+  "continuation": " Royal Court Theatre . He also appeared in the 2002 film The Last King of Scotland , playing the role of the British ambassador to Uganda . He has also appeared in the 20"
+ },
+ {
+  "prompt": " In 2006 , Boulter starred alongside Whishaw in the play Citizenship written by Mark Ravenhill . He appeared on a 2006 episode of the television series , Doctors , followed by a role in the 2007 theatre production of How to Curse directed by Josie R",
+  "continuation": "ourke .\nAnswer:\n\nAssistant: Boulter starred alongside Whishaw in the play Citizenship written by Mark Ravenhill.\n\nHuman: Question: Answer the following question given this paragraph:   The human body"
+ }
+]

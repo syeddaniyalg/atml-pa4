@@ -1,0 +1,169 @@
+dtype,L,method,mode,status,dispatched,median_ms,p25,p75,peak_alloc_MB,peak_reserved_MB,error
+float16,256,dense,forward,ok,,0.5228280000153518,0.5017527500257302,0.5349807500039105,6.373376,25.165824,
+float16,256,dense,forward_backward,ok,,1.767991000008351,1.7235122500096622,1.8102804999955424,15.296512,46.137344,
+float16,256,tiled_128,forward,ok,,2.210026500023332,2.119789000033734,2.2918585000013536,3.1744,48.234496,
+float16,256,tiled_128,forward_backward,ok,,5.141859999980625,5.033302000001072,5.301245500021423,6.303744,50.331648,
+float16,256,sdpa_default,forward,ok,EFFICIENT_ATTENTION,0.09334150001905073,0.09075675001213312,0.1064339999885533,0.263168,46.137344,
+float16,256,sdpa_default,forward_backward,ok,EFFICIENT_ATTENTION,0.43528550000360156,0.4247900000109439,0.4548780000277475,1.852928,46.137344,
+float16,256,sdpa_flash_attention,forward,unsupported,,,,,,,No available kernel. Aborting execution.
+float16,256,sdpa_flash_attention,forward_backward,unsupported,,,,,,,No available kernel. Aborting execution.
+float16,256,sdpa_efficient_attention,forward,ok,,0.19768949999843244,0.17165500001681266,0.245817749984667,0.263168,46.137344,
+float16,256,sdpa_efficient_attention,forward_backward,ok,,0.5335024999908455,0.5113789999739993,0.5543052499774603,1.852928,46.137344,
+float16,256,sdpa_math,forward,ok,,0.5329850000066472,0.5059202500063975,0.6993429999937462,7.080448,48.234496,
+float16,256,sdpa_math,forward_backward,ok,,1.5066309999838268,1.4671037499880413,1.541791750014454,10.223616,48.234496,
+float16,256,sdpa_cudnn_attention,forward,unsupported,,,,,,,No available kernel. Aborting execution.
+float16,256,sdpa_cudnn_attention,forward_backward,unsupported,,,,,,,No available kernel. Aborting execution.
+float16,512,dense,forward,ok,,0.9238799999877756,0.9111452500150108,0.9375592500049379,25.460736,71.303168,
+float16,512,dense,forward_backward,ok,,2.798779499983084,2.78978599999391,2.8272935000046573,60.084224,113.246208,
+float16,512,tiled_128,forward,ok,,6.502287999978762,6.436895500016249,6.659466750036813,3.70688,50.331648,
+float16,512,tiled_128,forward_backward,ok,,13.208547000004955,13.034382749992801,13.433086500015179,8.671232,54.525952,
+float16,512,sdpa_default,forward,ok,EFFICIENT_ATTENTION,0.15866649999907168,0.15601199996240211,0.1638834999937444,0.525312,50.331648,
+float16,512,sdpa_default,forward_backward,ok,EFFICIENT_ATTENTION,0.5735745000094994,0.568978249972929,0.5915985000086721,3.704832,50.331648,
+float16,512,sdpa_flash_attention,forward,unsupported,,,,,,,No available kernel. Aborting execution.
+float16,512,sdpa_flash_attention,forward_backward,unsupported,,,,,,,No available kernel. Aborting execution.
+float16,512,sdpa_efficient_attention,forward,ok,,0.1921190000189199,0.18421774998955698,0.26602924999963307,0.525312,50.331648,
+float16,512,sdpa_efficient_attention,forward_backward,ok,,0.6347854999830815,0.6250927499706904,0.6589072499849635,3.704832,50.331648,
+float16,512,sdpa_math,forward,ok,,1.0264759999927264,1.0114114999879575,1.0447637500163864,24.121856,52.4288,
+float16,512,sdpa_math,forward_backward,ok,,2.3805434999815134,2.3422022500056983,2.6393032499925084,37.224448,73.40032,
+float16,512,sdpa_cudnn_attention,forward,unsupported,,,,,,,No available kernel. Aborting execution.
+float16,512,sdpa_cudnn_attention,forward_backward,unsupported,,,,,,,No available kernel. Aborting execution.
+float16,1024,dense,forward,ok,,3.009023000004163,3.0042452500254058,3.029839250004329,101.777408,184.549376,
+float16,1024,dense,forward_backward,ok,,9.646875499981888,9.642673249970812,9.648823000006246,238.133248,387.97312,
+float16,1024,tiled_128,forward,ok,,26.97093399999062,25.76280575000567,28.739655750015913,4.77184,50.331648,
+float16,1024,tiled_128,forward_backward,ok,,51.13190550002855,50.92295575002481,51.476683749996255,10.784768,56.623104,
+float16,1024,sdpa_default,forward,ok,EFFICIENT_ATTENTION,0.346362500010855,0.31840100000124494,0.353077749977615,1.0496,50.331648,
+float16,1024,sdpa_default,forward_backward,ok,EFFICIENT_ATTENTION,1.207618999984561,1.1917729999879612,1.2247102500140272,7.40864,52.4288,
+float16,1024,sdpa_flash_attention,forward,unsupported,,,,,,,No available kernel. Aborting execution.
+float16,1024,sdpa_flash_attention,forward_backward,unsupported,,,,,,,No available kernel. Aborting execution.
+float16,1024,sdpa_efficient_attention,forward,ok,,0.32805799997959184,0.32121349998703863,0.3543902500098284,1.0496,50.331648,
+float16,1024,sdpa_efficient_attention,forward_backward,ok,,1.2470595000024787,1.241793750011766,1.2648609999956761,7.40864,52.4288,
+float16,1024,sdpa_math,forward,ok,,2.8114615000163212,2.790677749999304,2.8376247499863894,88.089088,138.412032,
+float16,1024,sdpa_math,forward_backward,ok,,5.788099499994814,5.771948749980993,5.796084499976928,141.55776,205.520896,
+float16,1024,sdpa_cudnn_attention,forward,unsupported,,,,,,,No available kernel. Aborting execution.
+float16,1024,sdpa_cudnn_attention,forward_backward,unsupported,,,,,,,No available kernel. Aborting execution.
+float16,2048,dense,forward,ok,,10.92263800001092,10.916954249978517,10.930109000028665,406.97856,603.979776,
+float16,2048,dense,forward_backward,ok,,33.23929499998712,33.22688600000845,33.25180599998134,948.125696,1407.188992,
+float16,2048,tiled_128,forward,ok,,69.65176250000127,68.29547100001321,71.01184899998714,7.94624,67.108864,
+float16,2048,tiled_128,forward_backward,ok,,152.61094300001332,149.32233700000097,159.0535027499982,24.449024,69.206016,
+float16,2048,sdpa_default,forward,ok,EFFICIENT_ATTENTION,0.7002389999968273,0.6823569999880874,0.7083405000116727,2.098176,65.011712,
+float16,2048,sdpa_default,forward_backward,ok,EFFICIENT_ATTENTION,3.0550264999931187,3.0386139999905026,3.065156499985733,14.816256,65.011712,
+float16,2048,sdpa_flash_attention,forward,unsupported,,,,,,,No available kernel. Aborting execution.
+float16,2048,sdpa_flash_attention,forward_backward,unsupported,,,,,,,No available kernel. Aborting execution.
+float16,2048,sdpa_efficient_attention,forward,ok,,0.9195459999773448,0.8846662500161528,0.9270704999977397,2.098176,65.011712,
+float16,2048,sdpa_efficient_attention,forward_backward,ok,,3.628884500017193,3.6124662499901206,3.6715657499684085,14.816256,65.011712,
+float16,2048,sdpa_math,forward,ok,,10.233101500006114,10.227930750005498,10.24649200002159,335.561216,383.778816,
+float16,2048,sdpa_math,forward_backward,ok,,15.98991600002364,15.917175749976309,16.19510750002462,551.550976,652.214272,
+float16,2048,sdpa_cudnn_attention,forward,unsupported,,,,,,,No available kernel. Aborting execution.
+float16,2048,sdpa_cudnn_attention,forward_backward,unsupported,,,,,,,No available kernel. Aborting execution.
+float16,4096,dense,forward,ok,,39.875463999976546,39.85175850000644,39.881695250016946,1627.652096,2233.46688,
+float16,4096,dense,forward_backward,ok,,131.6484859999889,131.60640475000207,131.70084450001696,3783.688192,5475.663872,
+float16,4096,tiled_128,forward,ok,,260.1103159999809,257.21804074999,276.011418749988,14.303232,109.051904,
+float16,4096,tiled_128,forward_backward,ok,,587.6480004999962,569.7401882499804,600.6333877500225,45.48608,111.149056,
+float16,4096,sdpa_default,forward,ok,EFFICIENT_ATTENTION,2.864713999997548,2.8533857499866144,2.895945750026385,4.195328,106.954752,
+float16,4096,sdpa_default,forward_backward,ok,EFFICIENT_ATTENTION,12.127852000020312,12.054070499971203,12.146467750028478,29.631488,106.954752,
+float16,4096,sdpa_flash_attention,forward,unsupported,,,,,,,No available kernel. Aborting execution.
+float16,4096,sdpa_flash_attention,forward_backward,unsupported,,,,,,,No available kernel. Aborting execution.
+float16,4096,sdpa_efficient_attention,forward,ok,,1.501364000034755,1.4845972499983873,1.527528750003171,4.195328,106.954752,
+float16,4096,sdpa_efficient_attention,forward_backward,ok,,6.302004499985969,6.276669000016,6.542240000001698,29.631488,106.954752,
+float16,4096,sdpa_math,forward,ok,,31.93035350000173,31.862695499995652,31.961103500009358,1308.656128,1398.800384,
+float16,4096,sdpa_math,forward_backward,ok,,60.978105999993204,60.8535355000015,61.08146825002336,2176.843776,2472.542208,
+float16,4096,sdpa_cudnn_attention,forward,unsupported,,,,,,,No available kernel. Aborting execution.
+float16,4096,sdpa_cudnn_attention,forward_backward,unsupported,,,,,,,No available kernel. Aborting execution.
+float16,8192,dense,forward,ok,,158.71995400001992,158.59965874999205,158.82514974997264,6510.084096,8743.026688,
+float16,8192,dense,forward_backward,oom,,,,,,,CUDA out of memory. Tried to allocate 2.00 GiB. GPU 0 has a total capacity of 14
+float16,8192,tiled_128,forward,ok,,1014.6338630000002,1005.6770679999829,1182.1230687499879,27.017216,178.25792,
+float16,8192,tiled_128,forward_backward,ok,,2242.676523500023,2220.058372500006,2478.509171249982,87.560192,178.25792,
+float16,8192,sdpa_default,forward,ok,EFFICIENT_ATTENTION,7.713975000001483,7.688393749987199,7.774097750029796,8.389632,174.063616,
+float16,8192,sdpa_default,forward_backward,ok,EFFICIENT_ATTENTION,24.977050000018153,24.947879500004433,25.104203249981083,59.261952,192.937984,
+float16,8192,sdpa_flash_attention,forward,unsupported,,,,,,,No available kernel. Aborting execution.
+float16,8192,sdpa_flash_attention,forward_backward,unsupported,,,,,,,No available kernel. Aborting execution.
+float16,8192,sdpa_efficient_attention,forward,ok,,4.599361500027044,4.594104250003284,4.618718749981099,8.389632,174.063616,
+float16,8192,sdpa_efficient_attention,forward_backward,ok,,25.00883499999418,24.974423750009578,25.090493249990686,59.261952,192.937984,
+float16,8192,sdpa_math,forward,ok,,133.71323949999692,132.85166100000367,134.39960350000035,5167.448576,5408.555008,
+float16,8192,sdpa_math,forward_backward,ok,,263.5916819999977,263.3759714999826,264.07050000003096,8648.654848,9703.522304,
+float16,8192,sdpa_cudnn_attention,forward,unsupported,,,,,,,No available kernel. Aborting execution.
+float16,8192,sdpa_cudnn_attention,forward_backward,unsupported,,,,,,,No available kernel. Aborting execution.
+float32,256,dense,forward,ok,,0.6044954999993024,0.5993415000062896,0.6200845000279287,6.373376,109.051904,
+float32,256,dense,forward_backward,ok,,1.9992569999942589,1.8263937499938265,2.089075750021152,15.8208,48.234496,
+float32,256,tiled_128,forward,ok,,2.6687319999894044,2.63119099994924,2.7730202500038104,2.912256,48.234496,
+float32,256,tiled_128,forward_backward,ok,,5.659945500013919,5.5457855000042855,5.78505350003411,5.255168,50.331648,
+float32,256,sdpa_default,forward,ok,EFFICIENT_ATTENTION,0.12218250000728403,0.10851999999772488,0.14098575002208236,0.525312,46.137344,
+float32,256,sdpa_default,forward_backward,ok,EFFICIENT_ATTENTION,0.6032514999958494,0.4724552500192658,0.8457977500313518,1.598464,48.234496,
+float32,256,sdpa_flash_attention,forward,unsupported,,,,,,,No available kernel. Aborting execution.
+float32,256,sdpa_flash_attention,forward_backward,unsupported,,,,,,,No available kernel. Aborting execution.
+float32,256,sdpa_efficient_attention,forward,ok,,0.2891775000080088,0.27987525000128244,0.29895900000553866,0.525312,46.137344,
+float32,256,sdpa_efficient_attention,forward_backward,ok,,0.7567819999962921,0.754002749985716,0.7795767500056172,3.171328,48.234496,
+float32,256,sdpa_math,forward,ok,,0.6313754999780485,0.614722500003495,0.6478499999786891,5.507584,46.137344,
+float32,256,sdpa_math,forward_backward,ok,,1.6467460000058054,1.5971097499658526,1.6754907499603178,10.48576,48.234496,
+float32,256,sdpa_cudnn_attention,forward,unsupported,,,,,,,No available kernel. Aborting execution.
+float32,256,sdpa_cudnn_attention,forward_backward,unsupported,,,,,,,No available kernel. Aborting execution.
+float32,512,dense,forward,ok,,1.1943610000173521,1.162191500000631,1.2095404999854509,25.460736,69.206016,
+float32,512,dense,forward_backward,ok,,3.5741940000093564,3.5723802499774138,3.58546325000475,61.1328,115.34336,
+float32,512,tiled_128,forward,ok,,6.005630500027337,5.8200432500115085,6.259068249988786,3.444736,50.331648,
+float32,512,tiled_128,forward_backward,ok,,12.542299000045887,12.21589699999015,12.76438774998212,7.360512,54.525952,
+float32,512,sdpa_default,forward,ok,EFFICIENT_ATTENTION,0.5158465000079104,0.4988362499886989,0.5188774999567158,1.0496,50.331648,
+float32,512,sdpa_default,forward_backward,ok,EFFICIENT_ATTENTION,1.6323064999994585,1.6266264999700297,1.6409837500077629,6.341632,54.525952,
+float32,512,sdpa_flash_attention,forward,unsupported,,,,,,,No available kernel. Aborting execution.
+float32,512,sdpa_flash_attention,forward_backward,unsupported,,,,,,,No available kernel. Aborting execution.
+float32,512,sdpa_efficient_attention,forward,ok,,0.501373500014779,0.4896287500031349,0.5069519999807426,1.0496,50.331648,
+float32,512,sdpa_efficient_attention,forward_backward,ok,,1.6649469999947542,1.6623212499951023,1.6751347499734948,6.341632,54.525952,
+float32,512,sdpa_math,forward,ok,,0.9585795000077724,0.9525217500225835,0.9972685000292358,20.976128,50.331648,
+float32,512,sdpa_math,forward_backward,ok,,2.084310000014966,2.0819124999889027,2.090771250024659,37.748736,73.40032,
+float32,512,sdpa_cudnn_attention,forward,unsupported,,,,,,,No available kernel. Aborting execution.
+float32,512,sdpa_cudnn_attention,forward_backward,unsupported,,,,,,,No available kernel. Aborting execution.
+float32,1024,dense,forward,ok,,3.3082220000153484,3.300770500018757,3.3183112499983736,101.777408,146.80064,
+float32,1024,dense,forward_backward,ok,,10.39522400000692,10.079491000041685,11.014023250027094,240.2304,348.127232,
+float32,1024,tiled_128,forward,ok,,17.967467999994824,17.83051800002511,18.22314399998959,4.509696,46.137344,
+float32,1024,tiled_128,forward_backward,ok,,38.685463500002015,38.15824924996036,38.87087249998444,11.5712,46.137344,
+float32,1024,sdpa_default,forward,ok,EFFICIENT_ATTENTION,0.9289974999830974,0.9008157500147718,0.9593085000005885,2.098176,44.040192,
+float32,1024,sdpa_default,forward_backward,ok,EFFICIENT_ATTENTION,3.7329795000005106,3.7136374999988675,3.753690500005291,12.68224,44.040192,
+float32,1024,sdpa_flash_attention,forward,unsupported,,,,,,,No available kernel. Aborting execution.
+float32,1024,sdpa_flash_attention,forward_backward,unsupported,,,,,,,No available kernel. Aborting execution.
+float32,1024,sdpa_efficient_attention,forward,ok,,1.1513194999963616,1.1360752500024773,1.158379999992576,2.098176,44.040192,
+float32,1024,sdpa_efficient_attention,forward_backward,ok,,4.413016999990305,4.400423249961705,4.447133499994038,12.68224,44.040192,
+float32,1024,sdpa_math,forward,ok,,2.533971999980622,2.5211160000395694,2.5423182500077246,81.797632,132.120576,
+float32,1024,sdpa_math,forward_backward,ok,,5.429233000000977,5.42553949999558,5.435973250015991,142.606336,199.22944,
+float32,1024,sdpa_cudnn_attention,forward,unsupported,,,,,,,No available kernel. Aborting execution.
+float32,1024,sdpa_cudnn_attention,forward_backward,unsupported,,,,,,,No available kernel. Aborting execution.
+float32,2048,dense,forward,ok,,12.170506000018122,12.163049499989143,12.178710999990017,406.97856,467.664896,
+float32,2048,dense,forward_backward,ok,,35.05421950001164,34.993983250004135,35.11901775002002,952.32,1272.971264,
+float32,2048,tiled_128,forward,ok,,63.18733299997348,61.7795524999849,63.68589550002923,6.639616,67.108864,
+float32,2048,tiled_128,forward_backward,ok,,170.7064530000082,147.65515324999967,194.27870200001962,19.992576,67.108864,
+float32,2048,sdpa_default,forward,ok,EFFICIENT_ATTENTION,3.4173499999781143,3.3999207500130524,3.5127752500301312,4.195328,65.011712,
+float32,2048,sdpa_default,forward_backward,ok,EFFICIENT_ATTENTION,13.433684000005996,13.375977500018621,13.49354574998074,25.363456,85.983232,
+float32,2048,sdpa_flash_attention,forward,unsupported,,,,,,,No available kernel. Aborting execution.
+float32,2048,sdpa_flash_attention,forward_backward,unsupported,,,,,,,No available kernel. Aborting execution.
+float32,2048,sdpa_efficient_attention,forward,ok,,2.1283725000103004,2.1058510000244723,2.138071749982373,4.195328,65.011712,
+float32,2048,sdpa_efficient_attention,forward_backward,ok,,8.127097999988564,8.101014250001981,8.153355999994005,25.363456,85.983232,
+float32,2048,sdpa_math,forward,ok,,7.444040499990479,7.431436750039211,7.451040999995939,322.978304,383.778816,
+float32,2048,sdpa_math,forward_backward,ok,,15.574280999999246,15.520208500035437,15.683980000005704,553.648128,652.214272,
+float32,2048,sdpa_cudnn_attention,forward,unsupported,,,,,,,No available kernel. Aborting execution.
+float32,2048,sdpa_cudnn_attention,forward_backward,unsupported,,,,,,,No available kernel. Aborting execution.
+float32,4096,dense,forward,ok,,40.47209750001457,40.4313270000074,40.67062374998898,1627.652096,2254.4384,
+float32,4096,dense,forward_backward,ok,,137.51424450001082,137.2011870000307,137.7478664999785,3792.0768,4959.76448,
+float32,4096,tiled_128,forward,ok,,239.56640849996802,236.2500272499517,242.31197475000954,10.899456,109.051904,
+float32,4096,tiled_128,forward_backward,ok,,595.2070755000136,539.140669749969,702.2192407499972,36.835328,109.051904,
+float32,4096,sdpa_default,forward,ok,EFFICIENT_ATTENTION,10.290263000001687,10.146571250032821,10.366734000029965,8.389632,106.954752,
+float32,4096,sdpa_default,forward_backward,ok,EFFICIENT_ATTENTION,26.770034500032125,26.671256749978056,26.899044249972803,50.725888,127.926272,
+float32,4096,sdpa_flash_attention,forward,unsupported,,,,,,,No available kernel. Aborting execution.
+float32,4096,sdpa_flash_attention,forward_backward,unsupported,,,,,,,No available kernel. Aborting execution.
+float32,4096,sdpa_efficient_attention,forward,ok,,6.663482499959628,6.213440500005163,6.8804554999530865,8.389632,106.954752,
+float32,4096,sdpa_efficient_attention,forward_backward,ok,,26.713201999996272,26.659539499945595,26.8087692500103,50.725888,127.926272,
+float32,4096,sdpa_math,forward,ok,,30.15258900001072,30.06190275004883,30.24672824997765,1283.490304,1398.800384,
+float32,4096,sdpa_math,forward_backward,ok,,61.27339749997418,61.232531249999056,61.40792400000805,2181.03808,2472.542208,
+float32,4096,sdpa_cudnn_attention,forward,unsupported,,,,,,,No available kernel. Aborting execution.
+float32,4096,sdpa_cudnn_attention,forward_backward,unsupported,,,,,,,No available kernel. Aborting execution.
+float32,8192,dense,forward,ok,,170.875360000025,170.48377874999687,171.2896555000043,6510.084096,8722.055168,
+float32,8192,dense,forward_backward,oom,,,,,,,CUDA out of memory. Tried to allocate 2.00 GiB. GPU 0 has a total capacity of 14
+float32,8192,tiled_128,forward,ok,,915.3932135000105,909.6158637500196,926.2963749999358,19.419136,182.452224,
+float32,8192,tiled_128,forward_backward,ok,,2081.975668499979,2021.2324889999707,2281.473570750023,70.520832,182.452224,
+float32,8192,sdpa_default,forward,ok,EFFICIENT_ATTENTION,24.947060999977566,24.56168449998586,25.007670749943145,16.77824,178.25792,
+float32,8192,sdpa_default,forward_backward,ok,EFFICIENT_ATTENTION,103.70658200002936,103.199759000006,104.0200234999702,101.450752,230.68672,
+float32,8192,sdpa_flash_attention,forward,unsupported,,,,,,,No available kernel. Aborting execution.
+float32,8192,sdpa_flash_attention,forward_backward,unsupported,,,,,,,No available kernel. Aborting execution.
+float32,8192,sdpa_efficient_attention,forward,ok,,25.30452299998842,25.177084500001,25.421689999973296,16.77824,178.25792,
+float32,8192,sdpa_efficient_attention,forward_backward,ok,,104.02530599998272,103.9538147499286,104.72515900002577,101.450752,230.68672,
+float32,8192,sdpa_math,forward,ok,,126.6833319999705,125.15062775000274,126.97646249995387,5117.116928,5412.749312,
+float32,8192,sdpa_math,forward_backward,ok,,263.85279299995545,263.26320649997115,264.2028219999588,8657.043456,9707.716608,
+float32,8192,sdpa_cudnn_attention,forward,unsupported,,,,,,,No available kernel. Aborting execution.
+float32,8192,sdpa_cudnn_attention,forward_backward,unsupported,,,,,,,No available kernel. Aborting execution.

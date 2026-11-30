@@ -1,0 +1,23 @@
+{
+ "cond": "q1_b4",
+ "kind": "rtn",
+ "bits": 4,
+ "compression_seconds": 2.6016504764556885,
+ "sparsity": 0.1495112746942039,
+ "total_bytes": 1152842752,
+ "eligible_bytes": 685805568,
+ "nominal_bits": 4.0,
+ "calib_error": 0.0105356615499303,
+ "calib_block_error": 0.0019109409770732913,
+ "dev_nll": 2.609549957879032,
+ "calib_nll": 2.7098929297733885,
+ "ppl_wikitext": 18.895759085357724,
+ "ppl_c4": 16.729010471724617,
+ "nll_wikitext": 2.9389375098689534,
+ "nll_c4": 2.8171443663113256,
+ "n_wikitext": 50000,
+ "n_c4": 50000,
+ "hs_n": 2000,
+ "hs_acc": 0.489,
+ "hs_acc_norm": 0.6685
+}

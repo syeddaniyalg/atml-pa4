@@ -1,0 +1,167 @@
+{
+ "seed": 6304,
+ "note": "ID-only manifests derived from the course atml-pa4-datasets locked manifests",
+ "split": "C4 train dev",
+ "items": [
+  {
+   "id": "c4train-3581",
+   "source_row": 3581,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3590",
+   "source_row": 3590,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3687",
+   "source_row": 3687,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3794",
+   "source_row": 3794,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3809",
+   "source_row": 3809,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3821",
+   "source_row": 3821,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3936",
+   "source_row": 3936,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-3994",
+   "source_row": 3994,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-4081",
+   "source_row": 4081,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-4175",
+   "source_row": 4175,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-4190",
+   "source_row": 4190,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-4225",
+   "source_row": 4225,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-4235",
+   "source_row": 4235,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-4248",
+   "source_row": 4248,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-4257",
+   "source_row": 4257,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-4298",
+   "source_row": 4298,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-4400",
+   "source_row": 4400,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-4460",
+   "source_row": 4460,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-4466",
+   "source_row": 4466,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-4502",
+   "source_row": 4502,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-4511",
+   "source_row": 4511,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-4517",
+   "source_row": 4517,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-4604",
+   "source_row": 4604,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-4622",
+   "source_row": 4622,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-4629",
+   "source_row": 4629,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-4656",
+   "source_row": 4656,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-4658",
+   "source_row": 4658,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-4665",
+   "source_row": 4665,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-4666",
+   "source_row": 4666,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-4676",
+   "source_row": 4676,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-4703",
+   "source_row": 4703,
+   "n_tokens": 512
+  },
+  {
+   "id": "c4train-4722",
+   "source_row": 4722,
+   "n_tokens": 512
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+\begin{tabular}{llllllllll}
+\toprule
+method & prefill\_ms & scoring\_ms & compress\_ms & suffix\_ms & decode\_ms\_tok & packed\_MB & actual\_packed\_MB & decode\_component\_MB & peak\_alloc\_MB \\
+\midrule
+fp16 & 749.4 & 81.24 & 3.198 & 46.13 & 35.24 & 112.5 &  & 1.109 & 3611 \\
+sink\_recent & 749.4 & 81.24 & 17.06 & 43.29 & 35.32 & 32.23 &  & 1.11 & 3472 \\
+qa\_evict & 749.4 & 81.24 & 16.59 & 43.42 & 35.78 & 32.22 &  & 1.109 & 3476 \\
+int4\_token & 749.4 & 81.24 & 2303 & 55.12 & 36.41 & 32.23 & 32.23 & 1.424 & 3615 \\
+int4\_channel\_k & 749.4 & 81.24 & 2382 & 54.42 & 36.48 & 32.23 & 32.23 & 1.109 & 3615 \\
+hybrid & 749.4 & 81.24 & 92.71 & 44.3 & 35.44 & 31.24 & 31.24 & 1.109 & 3616 \\
+\bottomrule
+\end{tabular}

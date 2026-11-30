@@ -1,0 +1,6 @@
+{
+ "n": 2000,
+ "acc": 0.3245,
+ "acc_norm": 0.3995,
+ "prompt": "lm-eval hellaswag: '{activity_label}: {ctx_a} {ctx_b.capitalize()}' + ' ' + ending; acc_norm = ll / len(ending chars)"
+}

@@ -1,0 +1,3 @@
+$ /usr/bin/python3 -m atml.task3 merge --method on_policy --seed 6305
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796025429.857738     484 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.

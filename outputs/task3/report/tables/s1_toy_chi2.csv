@@ -1,0 +1,3 @@
+sampler,chi2,df,p_value,rejected_at_0_01,min_expected,accept_rate
+correct,24.277950000000054,26,0.5600752056321843,False,600.0,0.5741048829494899
+incorrect_residual_is_p,22114.70648703704,26,0.0,True,600.0,0.5842798774259449
