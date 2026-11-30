@@ -1,4 +1,5 @@
 import os
+import shutil
 import subprocess
 import sys
 import time
@@ -12,7 +13,7 @@ def in_notebook():
     try:
         from IPython import get_ipython
         ip = get_ipython()
-        return ip is not None and "IPKernelApp" in ip.config
+        return ip is not None and ("IPKernelApp" in ip.config or "google.colab" in sys.modules)
     except Exception:
         return False
 
@@ -69,7 +70,9 @@ def run_jobs(jobs, gpus=None, keep=8, refresh=1.0, log_subdir="logs", stop_on_er
         gpus = list(range(gpu_count()))
     pending = deque(jobs)
     slots = [Slot(g) for g in gpus]
-    log_root = out_dir(log_subdir)
+    keep_root = out_dir(log_subdir)
+    log_root = Path(os.environ["ATML_LOGS"]) if os.environ.get("ATML_LOGS") else keep_root
+    log_root.mkdir(parents=True, exist_ok=True)
     nb = in_notebook()
     if not nb and hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(errors="replace")
@@ -101,6 +104,8 @@ def run_jobs(jobs, gpus=None, keep=8, refresh=1.0, log_subdir="logs", stop_on_er
                 if code is not None:
                     s.tail.poll()
                     s.logf.close()
+                    if log_root != keep_root:
+                        shutil.copy2(s.tail.path, keep_root / s.tail.path.name)
                     res = dict(name=s.job["name"], gpu=s.gpu, code=code, minutes=(time.time() - s.t0) / 60, log=str(s.tail.path))
                     results.append(res)
                     if code != 0:
