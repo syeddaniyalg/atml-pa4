@@ -124,6 +124,9 @@ def unmerged(cfg, name):
 
 
 def sampler_tests(cfg):
+    if exists(S_("sampler_tests.json")):
+        log("sampler tests already complete")
+        return
     from .toy import run as toy_run
     t = cfg["toy"]
     out = dict(toy=toy_run(t["samples"], t["gamma"], t["length"], cfg["seed"], t["alpha"]))
