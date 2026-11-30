@@ -42,7 +42,7 @@ def public_ready():
 def setup(flag):
     if not root().exists():
         raise FileNotFoundError(f"course data repository not found at {root()} (set ATML_COURSE)")
-    subprocess.run([sys.executable, "scripts/setup_data.py", flag], cwd=root(), check=True)
+    subprocess.run([sys.executable, "-m", "atml.common.course_shim", flag], cwd=root(), check=True)
 
 
 def ensure_public():

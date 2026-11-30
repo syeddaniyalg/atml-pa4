@@ -45,7 +45,8 @@ def main():
         from ..common import course
         if not course.has(course.BANKS):
             course.setup("--prefix-banks")
-        save_json(out_file("task3", "checks", "course_banks.json"), dict(imported=banks.import_course(cfg), revisions=course.revisions()))
+        save_json(out_file("task3", "checks", "course_banks.json"), dict(imported=banks.import_course(cfg), revisions=course.revisions(),
+                                                                         runner="atml.common.course_shim (generate(generator=g) seeds torch from g.initial_seed())"))
     elif a.cmd == "sampler-tests":
         bench.sampler_tests(cfg)
     elif a.cmd == "pool":
